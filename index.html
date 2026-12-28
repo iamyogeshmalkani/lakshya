@@ -683,14 +683,17 @@ function frame(){
     const r=fly.len-fly.d,vel=VF;fly.d=Math.min(fly.len,fly.d+vel*dt);fly.t+=dt;
     const s=sAt(fly,fly.d),pt=bz(fly.p,s),tg=bzd(fly.p,s),phi=Math.atan2(tg.x,-tg.y)+.045*Math.sin(fly.t*55)*Math.exp(-fly.t*1.6);
     setArrow(pt.x,pt.y,phi,vel*.075);fly.pt=pt;fly.v=vel;
-    if(r<SLOW+520&&phase==='ride')phase='near';
+    if(r<SLOW+520&&phase==='ride'){phase='near';fly.from={...camS};fly.r0=r}
     if(fly.d>=fly.len){fly.hit=true;impact(phi)}
   }else if(st==='ready'||st==='drawing'){const t=rot(0,D+p-L,th);setArrow(BOW.x+t.x,BOW.y+t.y,th,0)}
   const n=rot(0,D+p+S*.06,th);ghost.setAttribute('cx',BOW.x+n.x);ghost.setAttribute('cy',BOW.y+n.y);ghost.setAttribute('opacity',g*.9);
   // the camera: each framing is a target it eases towards, quickly while it rides with the arrow, slowly when it settles
   if(phase==='idle'){const q=pull/P;tgt={x:-10-90*q,y:BOW.y,k:kIdle()*(1+.03*q),r:0}}
   else if(phase==='ride'){const k=kRide(),e=sm(fly.t/.5);rp=4+10*e;rk=2.2;tgt={x:fly.pt.x-VW/k*.1+fly.v/rp,y:fly.pt.y*.6+BOW.y*.4,k,r:1.3*Math.sin(fly.t*2.1)*e}}
-  else if(phase==='near'){const k=kNear(),r=fly.len-fly.d;rp=3.4;rk=2.6;tgt={x:fly.b.x-VW/k*.1,y:fly.b.y+10,k:k*(.72+.28*sm(1-r/(SLOW+520))),r:0}}
+  else if(phase==='near'){   // the last stretch is tied to the arrow, not eased: camera and arrow reach the date together, on any screen
+    const q=clamp(1-(fly.len-fly.d)/fly.r0,0,1),f=fly.from,m=(x,y,t)=>x+(y-x)*t;
+    let e;if(wide()){const k=kNear();e={x:fly.b.x-VW/k*.1,y:fly.b.y+10,k}}else e=finalCam();   // a narrow screen frames the whole calendar before the hit
+    camS={x:m(f.x,e.x,q),y:m(f.y,e.y,q),k:m(f.k,e.k,sm(q)),r:m(f.r,0,q)}}
   else if(phase==='hit'&&now-hitT>520)phase='final';   // a held breath on the hit before the camera pulls back
   if(phase==='final'){tgt=finalCam();rp=2.3;rk=2.3}
   let moving=false;
