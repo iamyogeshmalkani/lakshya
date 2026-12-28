@@ -520,18 +520,18 @@ const bowImg=(f,y,h)=>`<image href="img/${f}.webp" x="268" y="${y}" width="164" 
   document.title=`${W.bride} weds ${W.groom}`;
   // far: the wall of painted windows, dark until the arrow brings the light
   const wins=['win-scene','win-haldi','win-sangeet','win-invite','win-vivah','win-haldi'];
-  $('lyFar').innerHTML=`<div class="farwall"></div>${wins.map((w,i)=>`<img class="win" src="img/${w}.webp" style="left:${650+i*780}px${i===5?';transform:scaleX(-1)':''}" alt="" decoding="async">`).join('')}<div class="fardark"></div>`;
+  $('lyFar').innerHTML=`<div class="farwall"></div>${wins.map((w,i)=>`<img class="win" data-src="img/${w}.webp" style="left:${650+i*780}px${i===5?';transform:scaleX(-1)':''}" alt="" decoding="async">`).join('')}<div class="fardark"></div>`;
   // mid: the floor, the guests the arrow flies over, the arch with the calendar, the bow
   const ppl=[['in-mehndi',1350,492,388],['in-geet',2150,475,248],['in-naach',2950,457,405],['in-haldi',3750,472,382]];
   $('lyMid').innerHTML=`<div class="floor"></div>
-    ${ppl.map(([f,x,w,h])=>`<img class="ppl" src="decor/${f}.webp" style="left:${x}px;top:${1004-h}px;width:${w}px" alt="" decoding="async">`).join('')}
+    ${ppl.map(([f,x,w,h])=>`<img class="ppl" data-src="decor/${f}.webp" style="left:${x}px;top:${1004-h}px;width:${w}px" alt="" decoding="async">`).join('')}
     ${[1900,2700,3500,4350].map(x=>`<span class="dy" style="left:${x}px;top:906px"><img src="decor/diya-lotus.webp" alt=""></span>`).join('')}
-    <img class="ppl" src="decor/kalash.webp" style="left:4560px;top:840px;width:150px" alt="">
+    <img class="ppl" data-src="decor/kalash.webp" style="left:4560px;top:840px;width:150px" alt="">
     <div class="wall" style="left:${XW}px"></div>
     <div class="niche" style="left:${XC-490}px;top:-560px;width:980px;height:1491px"></div>
-    <img class="arch" src="img/arch.webp" style="left:${XC-490}px;top:-560px;width:980px" alt="">
-    <img class="lan" src="decor/lantern-1.webp" style="left:${XC-700}px;top:-330px;width:170px" alt="">
-    <img class="lan b" src="decor/lantern-3.webp" style="left:${XC+530}px;top:-330px;width:170px" alt="">
+    <img class="arch" data-src="img/arch.webp" style="left:${XC-490}px;top:-560px;width:980px" alt="">
+    <img class="lan" data-src="decor/lantern-1.webp" style="left:${XC-700}px;top:-330px;width:170px" alt="">
+    <img class="lan b" data-src="decor/lantern-3.webp" style="left:${XC+530}px;top:-330px;width:170px" alt="">
     <div class="hang" id="hang" style="left:${XC-320}px;top:-40px"><i class="nail"></i><svg class="cord" viewBox="0 0 100 46" preserveAspectRatio="none" aria-hidden="true"><path d="M2 46L50 4 98 46" vector-effect="non-scaling-stroke"/></svg><div class="cal" id="cal" role="img" aria-label="A wall calendar for ${when(main,{month:'long'})} ${Y}">${calendarHTML()}</div></div>
     <div class="middark"></div><div class="spot" style="left:${BOW.x+40}px;top:${BOW.y}px"></div>
     <svg class="wsvg" aria-hidden="true"><defs><linearGradient id="gStreak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3DC" stop-opacity=".75"/><stop offset="1" stop-color="#FFF3DC" stop-opacity="0"/></linearGradient></defs>
@@ -539,10 +539,13 @@ const bowImg=(f,y,h)=>`<image href="img/${f}.webp" x="268" y="${y}" width="164" 
       <g id="arw"><rect id="streak" x="-2.6" y="202" width="5.2" height="0" fill="url(#gStreak)"/>${ARROW(true)}</g>
       <circle id="ghost" fill="rgba(251,235,208,.25)" stroke="#FBEBD0" stroke-width="4" opacity="0"/></svg>`;
   // front: garlands, lanterns and petals passing close to the lens
-  let fr='';for(let x=1150;x<6300;x+=560)fr+=`<img class="ftor" src="decor/toran.webp" style="left:${x}px;top:-235px" alt="">`;
-  [1250,2250,3250,4250,5200].forEach((x,i)=>fr+=`<img class="flan" src="decor/lantern-${i%2?3:1}.webp" style="left:${x}px;top:-430px;animation-delay:${-i*.9}s" alt="">`);
-  for(let i=0;i<18;i++){const x=1300+i*290+(i*137%120),y=120+(i*263%780),s=34+(i*53%40);fr+=`<img class="fp" src="decor/petal${1+i%6}.webp" style="left:${x}px;top:${y}px;width:${s}px;animation-delay:${-i*.7}s" alt="">`}
+  let fr='';for(let x=1150;x<6300;x+=560)fr+=`<img class="ftor" data-src="decor/toran.webp" style="left:${x}px;top:-235px" alt="">`;
+  [1250,2250,3250,4250,5200].forEach((x,i)=>fr+=`<img class="flan" data-src="decor/lantern-${i%2?3:1}.webp" style="left:${x}px;top:-430px;animation-delay:${-i*.9}s" alt="">`);
+  for(let i=0;i<18;i++){const x=1300+i*290+(i*137%120),y=120+(i*263%780),s=34+(i*53%40);fr+=`<img class="fp" data-src="decor/petal${1+i%6}.webp" style="left:${x}px;top:${y}px;width:${s}px;animation-delay:${-i*.7}s" alt="">`}
   $('lyFront').innerHTML=fr;
+  // fetched once the first screen has loaded, or at the first touch if that comes sooner
+  const world=()=>document.querySelectorAll('#range img[data-src]').forEach(i=>{i.src=i.dataset.src;i.removeAttribute('data-src')});
+  addEventListener('load',world);$('range').addEventListener('pointerdown',world);$('range').addEventListener('click',world);
 
   $('who2').textContent=`${W.bride} & ${W.groom}`;
   $('title').innerHTML=`<p class="rz hi" lang="hi">${esc(W.aimHi)}</p><p class="tt">${esc(W.aimLine)}</p>`;
@@ -550,38 +553,38 @@ const bowImg=(f,y,h)=>`<image href="img/${f}.webp" x="268" y="${y}" width="164" 
   $('after').innerHTML=`<p class="k">${esc(W.aimEn)}</p><p class="nm rz">${esc(W.bride)}<i>weds</i>${esc(W.groom)}</p><p class="dt">${dayOf(main)}, ${dateOf(main)} ${yearOf(main)} · ${esc(W.town)}</p><a class="bt p" id="open" href="#invite">Open the invitation</a>`;
 
   /* ---- the invitation ---- */
-  $('hcard').innerHTML=`<img class="wm" src="img/kolam.webp" alt=""><div class="htor"></div>${rain(12,1400)}
-    <span class="hlan l" aria-hidden="true"><img src="decor/lantern-1.webp" alt=""></span><span class="hlan r" aria-hidden="true"><img src="decor/lantern-3.webp" alt=""></span>
-    <div class="harch"><div class="pg"></div><img class="fr" src="img/arch.webp" alt=""><div class="htx"><img class="lt" src="img/lotus.webp" alt=""><p class="kick">Together with their families</p>
+  $('hcard').innerHTML=`<img loading="lazy" class="wm" src="img/kolam.webp" alt=""><div class="htor"></div>${rain(12,1400)}
+    <span class="hlan l" aria-hidden="true"><img loading="lazy" src="decor/lantern-1.webp" alt=""></span><span class="hlan r" aria-hidden="true"><img loading="lazy" src="decor/lantern-3.webp" alt=""></span>
+    <div class="harch"><div class="pg"></div><img loading="lazy" class="fr" src="img/arch.webp" alt=""><div class="htx"><img loading="lazy" class="lt" src="img/lotus.webp" alt=""><p class="kick">Together with their families</p>
     <h1><span class="rz n" id="n1">${esc(W.bride)}</span><span class="amp">&amp;</span><span class="rz n" id="n2">${esc(W.groom)}</span></h1>
     <p class="hd"><span>${dayOf(main)}</span> <span class="rz">${when(main,{day:'numeric'})}</span> <span>${when(main,{month:'long'})}</span></p><p class="tw">${yearOf(main)} · ${esc(W.town)}</p></div>
-    <img class="hele" src="img/elephants.webp" alt=""></div><p class="scroll" aria-hidden="true">Scroll</p>`;
-  $('fam').innerHTML=`<img class="bells" src="img/bells.webp" alt="">${strs('l')}${strs('r')}<img class="crn bl" src="img/corner.webp" alt=""><img class="crn br" src="img/corner.webp" alt="">
-    <div class="inv rv"><div class="gw"><img class="ds" src="decor/diya-stand.webp" alt=""><img class="gn" src="img/ganesha.webp" alt="Lord Ganesha" loading="lazy"><img class="ds" src="decor/diya-stand.webp" alt=""></div>
+    <img loading="lazy" class="hele" src="img/elephants.webp" alt=""></div><p class="scroll" aria-hidden="true">Scroll</p>`;
+  $('fam').innerHTML=`<img loading="lazy" class="bells" src="img/bells.webp" alt="">${strs('l')}${strs('r')}<img loading="lazy" class="crn bl" src="img/corner.webp" alt=""><img loading="lazy" class="crn br" src="img/corner.webp" alt="">
+    <div class="inv rv"><div class="gw"><img loading="lazy" class="ds" src="decor/diya-stand.webp" alt=""><img class="gn" src="img/ganesha.webp" alt="Lord Ganesha" loading="lazy"><img loading="lazy" class="ds" src="decor/diya-stand.webp" alt=""></div>
     <p class="om rz" lang="hi">॥ श्री गणेशाय नमः ॥</p><p class="sl" lang="hi">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p></div>
-    <img class="knot rv" src="img/knot.webp" alt="">
-    <p class="lead ti rv">With the blessings of our elders</p><div class="royal rv"><img class="wm spin" src="decor/alpona.webp" alt=""><img src="img/royal-b.webp" alt="" loading="lazy"></div>
-    <div class="sides"><div class="side rv"><img class="ic" src="img/nath.webp" alt=""><span class="k">The bride</span><p class="nm rz">${esc(W.bride)}</p><p>daughter of<br><b>${esc(W.brideParents)}</b></p>${W.brideElders?`<p class="el">${esc(W.brideElders)}</p>`:''}</div>
-    <img class="lotus rv" src="img/lotus.webp" alt="">
-    <div class="side rv"><img class="ic" src="img/safa.webp" alt=""><span class="k">The groom</span><p class="nm rz">${esc(W.groom)}</p><p>son of<br><b>${esc(W.groomParents)}</b></p>${W.groomElders?`<p class="el">${esc(W.groomElders)}</p>`:''}</div></div>
+    <img loading="lazy" class="knot rv" src="img/knot.webp" alt="">
+    <p class="lead ti rv">With the blessings of our elders</p><div class="royal rv"><img loading="lazy" class="wm spin" src="decor/alpona.webp" alt=""><img src="img/royal-b.webp" alt="" loading="lazy"></div>
+    <div class="sides"><div class="side rv"><img loading="lazy" class="ic" src="img/nath.webp" alt=""><span class="k">The bride</span><p class="nm rz">${esc(W.bride)}</p><p>daughter of<br><b>${esc(W.brideParents)}</b></p>${W.brideElders?`<p class="el">${esc(W.brideElders)}</p>`:''}</div>
+    <img loading="lazy" class="lotus rv" src="img/lotus.webp" alt="">
+    <div class="side rv"><img loading="lazy" class="ic" src="img/safa.webp" alt=""><span class="k">The groom</span><p class="nm rz">${esc(W.groom)}</p><p>son of<br><b>${esc(W.groomParents)}</b></p>${W.groomElders?`<p class="el">${esc(W.groomElders)}</p>`:''}</div></div>
     <p class="req ti rv">request the honour of your presence as they begin their life together</p><img class="pea rv" src="img/peacocks.webp" alt="" loading="lazy">`;
-  $('count').innerHTML=`<div class="gar t"></div><img class="wm spin" src="img/kolam.webp" alt=""><img class="jh l" src="img/jhumka.webp" alt=""><img class="jh r" src="img/jhumka.webp" alt=""><img class="bowst rv" src="img/bow.webp" alt="" loading="lazy"><span class="k">The arrow lands in</span><div class="cd">${[['Days','दिन'],['Hours','घंटे'],['Minutes','मिनट'],['Seconds','सेकंड']].map(([e,h],i)=>`<div><b class="rz" id="cd${i}">0</b><span>${e}<i lang="hi">${h}</i></span></div>`).join('')}</div>
+  $('count').innerHTML=`<div class="gar t"></div><img loading="lazy" class="wm spin" src="img/kolam.webp" alt=""><img loading="lazy" class="jh l" src="img/jhumka.webp" alt=""><img loading="lazy" class="jh r" src="img/jhumka.webp" alt=""><img class="bowst rv" src="img/bow.webp" alt="" loading="lazy"><span class="k">The arrow lands in</span><div class="cd">${[['Days','दिन'],['Hours','घंटे'],['Minutes','मिनट'],['Seconds','सेकंड']].map(([e,h],i)=>`<div><b class="rz" id="cd${i}">0</b><span>${e}<i lang="hi">${h}</i></span></div>`).join('')}</div>
     <p class="sm"><span class="ti">${dayOf(main)}, ${dateOf(main)} ${yearOf(main)}</span> · ${esc(main.time)}</p><div class="gar b"></div>`;
-  $('evs').innerHTML=`${strs('l')}${strs('r')}<img class="bells" src="img/bells.webp" alt=""><div class="baraat" aria-hidden="true"><img src="img/baraat.webp" alt="" loading="lazy"></div><span class="k">The path of the arrow</span><h2 class="rz" id="evh">On the way to the ${ord(DAY)}</h2><p class="sub">It passed every function on its way to the date. Here they are, with the time and what to wear.</p>
+  $('evs').innerHTML=`${strs('l')}${strs('r')}<img loading="lazy" class="bells" src="img/bells.webp" alt=""><div class="baraat" aria-hidden="true"><img src="img/baraat.webp" alt="" loading="lazy"></div><span class="k">The path of the arrow</span><h2 class="rz" id="evh">On the way to the ${ord(DAY)}</h2><p class="sub">It passed every function on its way to the date. Here they are, with the time and what to wear.</p>
     <div class="track" id="track"><div class="line"></div><svg class="flyer" id="flyer" aria-hidden="true"><g transform="rotate(180) scale(.5)">${ARROW(true)}</g></svg>
-    ${W.events.map((e,i)=>{const v=ven(e);return `<article class="ev rv${i%2?' r':''}"><span class="node"></span><div class="card"><img class="cc a" src="img/corner.webp" alt=""><img class="cc b" src="img/corner.webp" alt="">
-      <div class="win2 jk${e.art?'':' solo'}"><div class="art">${e.art?`<img class="bg" src="${e.art}" alt="" loading="lazy">`:''}${e.pic?`<img class="fig" src="${e.pic}" alt="" loading="lazy">`:''}</div><img class="frm" src="img/jharokha.webp" alt=""><span class="seal"><b class="rz">${when(e,{day:'numeric'})}</b><small>${when(e,{month:'short'})}</small></span></div>
+    ${W.events.map((e,i)=>{const v=ven(e);return `<article class="ev rv${i%2?' r':''}"><span class="node"></span><div class="card"><img loading="lazy" class="cc a" src="img/corner.webp" alt=""><img loading="lazy" class="cc b" src="img/corner.webp" alt="">
+      <div class="win2 jk${e.art?'':' solo'}"><div class="art">${e.art?`<img class="bg" src="${e.art}" alt="" loading="lazy">`:''}${e.pic?`<img class="fig" src="${e.pic}" alt="" loading="lazy">`:''}</div><img loading="lazy" class="frm" src="img/jharokha.webp" alt=""><span class="seal"><b class="rz">${when(e,{day:'numeric'})}</b><small>${when(e,{month:'short'})}</small></span></div>
       <div class="etx"><p class="day">${dayOf(e)} · ${esc(e.time)}</p><h3 class="rz">${esc(e.title)}</h3>${e.venue?`<p class="day">${esc(v.name)}</p>`:''}${e.text?`<p class="x">${esc(e.text)}</p>`:''}
       ${e.dress?`<p class="dress">${e.colours?`<span class="sw">${e.colours.map(c=>`<i style="--c:${c}"></i>`).join('')}</span>`:''}<span><b>Wear</b> · ${esc(e.dress)}</span></p>`:''}
       ${e.sched?`<div class="sch">${e.sched.map(([t,x])=>`<div><b>${esc(t)}</b><span>${esc(x)}</span></div>`).join('')}</div>`:''}
       <div class="ft"><button class="bt" type="button" data-ics="${e.key}">Add to calendar</button>${e.venue?`<a class="bt" href="${maps(v)}" target="_blank" rel="noopener">Directions</a>`:''}</div></div></div></article>`}).join('')}</div>`;
   const vv=W.venue;
-  $('ven').innerHTML=`<img class="vl l" src="decor/lantern-1.webp" alt=""><img class="vl r" src="decor/lantern-3.webp" alt=""><span class="k"><span lang="hi">स्थान</span> · The venue</span><h2 class="rz" id="vnh">Where the arrow lands</h2>
-    <div class="vgrid"><div class="rv"><div class="win2 vwin"><div class="art"><img class="bg" src="img/win-scene.webp" alt="" loading="lazy"></div><img class="frm" src="img/arch.webp" alt=""></div></div>
+  $('ven').innerHTML=`<img loading="lazy" class="vl l" src="decor/lantern-1.webp" alt=""><img loading="lazy" class="vl r" src="decor/lantern-3.webp" alt=""><span class="k"><span lang="hi">स्थान</span> · The venue</span><h2 class="rz" id="vnh">Where the arrow lands</h2>
+    <div class="vgrid"><div class="rv"><div class="win2 vwin"><div class="art"><img class="bg" src="img/win-scene.webp" alt="" loading="lazy"></div><img loading="lazy" class="frm" src="img/arch.webp" alt=""></div></div>
     <div class="rv"><p class="vn rz">${esc(vv.name)}</p><p class="va">${esc(vv.address)}</p>${vv.note?`<p class="vt">${esc(vv.note)}</p>`:''}
     <div class="ft"><a class="bt p" href="${maps(vv)}" target="_blank" rel="noopener">Directions</a><button class="bt" type="button" data-ics="all">Add all to calendar</button></div></div></div>
-    <div class="ele rv" aria-hidden="true"><img src="img/elephants.webp" alt="" loading="lazy"><img class="kl" src="decor/kalash.webp" alt=""></div>`;
-  $('fin').innerHTML=`<div class="gar"></div>${rain(14,1200)}${strs('l')}${strs('r')}<div class="halo rv"><img class="wm spin" src="img/kolam.webp" alt=""><img class="shn" src="img/shehnai.webp" alt="" loading="lazy"></div><p class="hi rz rv" lang="hi">${esc(W.blessingHi)}</p><p class="b rv">${esc(W.blessing)}</p><p class="fm">The ${esc(W.families[0])} and ${esc(W.families[1])} families</p><div class="crest rv" aria-hidden="true"><img src="img/crest.webp" alt="" loading="lazy"><span class="mono rz">${esc([...W.bride][0])}<i>&amp;</i>${esc([...W.groom][0])}</span></div>
+    <div class="ele rv" aria-hidden="true"><img src="img/elephants.webp" alt="" loading="lazy"><img loading="lazy" class="kl" src="decor/kalash.webp" alt=""></div>`;
+  $('fin').innerHTML=`<div class="gar"></div>${rain(14,1200)}${strs('l')}${strs('r')}<div class="halo rv"><img loading="lazy" class="wm spin" src="img/kolam.webp" alt=""><img class="shn" src="img/shehnai.webp" alt="" loading="lazy"></div><p class="hi rz rv" lang="hi">${esc(W.blessingHi)}</p><p class="b rv">${esc(W.blessing)}</p><p class="fm">The ${esc(W.families[0])} and ${esc(W.families[1])} families</p><div class="crest rv" aria-hidden="true"><img src="img/crest.webp" alt="" loading="lazy"><span class="mono rz">${esc([...W.bride][0])}<i>&amp;</i>${esc([...W.groom][0])}</span></div>
     <div class="diyas" aria-hidden="true">${'<span><img src="decor/diya-lotus.webp" alt="" loading="lazy"></span>'.repeat(5)}</div><button class="bt g again" type="button" id="again">Shoot the arrow again</button>`;
 }
 const fits=()=>{const a=$('n1'),b=$('n2'),m=$('n1').closest('.harch').clientWidth*.18;fit(a,m);fit(b,m);const s=Math.min(parseFloat(a.style.fontSize),parseFloat(b.style.fontSize));a.style.fontSize=b.style.fontSize=s+'px'};
