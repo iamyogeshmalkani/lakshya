@@ -467,13 +467,13 @@ music.addEventListener('play',mstate);music.addEventListener('pause',mstate);
 mbtn.addEventListener('click',()=>{if(music.paused){muted=false;playMusic()}else{muted=true;music.pause()}});
 let resume=false;document.addEventListener('visibilitychange',()=>{if(document.hidden){resume=!music.paused;music.pause()}else if(resume)playMusic()});
 
-// the arrow, drawn pointing up with its tip at 0,0 and its nock 202 units below, a rolled letter tied on near the feathers.
-// without its head it is buried in what it hit
-const A=202;
-const ARROW=head=>(head?'<path d="M0 0L-8.5 25 0 19.5 8.5 25Z" fill="#E6C47F" stroke="#6B4310" stroke-width="1.4" stroke-linejoin="round"/>':'<circle r="3.6" fill="#2A1A12" opacity=".5"/>')
-  +`<rect x="-2.4" y="${head?19:1}" width="4.8" height="${head?178:196}" rx="2.2" fill="#5E3A1C"/><rect x="-.7" y="${head?21:3}" width="1.4" height="${head?170:188}" fill="#B98048"/>`
-  +'<rect x="-6.5" y="104" width="13" height="30" rx="6" fill="#F6E6CA" stroke="#B88A3E" stroke-width="1.2"/><path d="M-6.5 113h13M-6.5 125h13" stroke="#9E1B32" stroke-width="1.6"/>'
-  +'<path d="M-1.8 148C-11 154-15 170-15 190L-1.8 183Z" fill="#9E1B32"/><path d="M1.8 148C11 154 15 170 15 190L1.8 183Z" fill="#E6C47F"/><rect x="-3.4" y="142" width="6.8" height="4" fill="#B88A3E"/><rect x="-3.4" y="191" width="6.8" height="10" rx="2" fill="#2A1A12"/>';
+// the arrow, a photograph lying along its own length: tip at 0,0, nock 202 units below.
+// stuck in the calendar its head is buried, so that version stops at the ferrule
+const A=202,AK=A/1853/.6;
+const ARROW=head=>head?`<image href="img/arrow.webp" width="1118" height="85" preserveAspectRatio="none" transform="matrix(0 ${-AK} ${AK} 0 ${-70.5*AK*.6} ${1857*AK*.6})"/>`
+  :`<circle r="4" fill="#120A06" opacity=".55"/><image href="img/arrow-in.webp" width="1027" height="85" preserveAspectRatio="none" transform="matrix(0 ${-AK} ${AK} 0 ${-70.5*AK*.6} ${1711*AK*.6})"/>`;
+// the bow, a photograph cut into a top limb, a grip and a bottom limb. Picture pixels (u across, v along) map onto
+// the bow's own frame: v runs along the limbs, u toward the string. Each limb turns about its end of the grip as the string comes back
 
 // ornament helpers: petals that fall, flower strings that hang, a slow kolam behind
 const rain=(n,h)=>`<div class="rain" aria-hidden="true">${Array.from({length:n},(_,i)=>`<i style="left:${(i*37+11)%100}%;--s:${16+(i*7)%16}px;--u:url(decor/petal${1+i%6}.webp);--d:${9+(i*5)%7}s;--t:${-(i*1.7)%11}s;--x:${(i%2?1:-1)*(30+(i*13)%60)}px;--h:${h||1100}px"></i>`).join('')}</div>`;
@@ -494,6 +494,11 @@ function calendarHTML(){
 }
 // the world, in units: the bow at the origin end, the calendar's wall far to the right. FAR and FRONT are how fast those layers pass
 const S=520,D=S*.2,P=S*.42,L=S*.8,BOW={x:0,y:520},FAR=.55,FRONT=1.35,XW=5000,XC=5800;
+// BY slides the picture along the arrow so that at rest the string, tip to tip, lies at D behind the grip
+const BS=.43,BF0=.12,BF1=.22,BY=D-(BS*(305-310)+BS*(640-66)*Math.sin(BF0)+BS*(372-305)*Math.cos(BF0)),
+  BM=`matrix(0 ${BS} ${BS} 0 ${-704*BS} ${BY-310*BS})`,bp=(u,v)=>({x:(v-704)*BS,y:(u-310)*BS+BY});
+const PVA=bp(305,640),PVB=bp(305,770),TPA=bp(372,66),TPB=bp(371,1346);
+const bowImg=(f,y,h)=>`<image href="img/${f}.webp" x="268" y="${y}" width="164" height="${h}" transform="${BM}"/>`;
 {
   document.title=`${W.bride} weds ${W.groom}`;
   // far: the wall of painted windows, dark until the arrow brings the light
@@ -513,8 +518,7 @@ const S=520,D=S*.2,P=S*.42,L=S*.8,BOW={x:0,y:520},FAR=.55,FRONT=1.35,XW=5000,XC=
     <div class="hang" id="hang" style="left:${XC-320}px;top:-40px"><i class="nail"></i><svg class="cord" viewBox="0 0 100 46" preserveAspectRatio="none" aria-hidden="true"><path d="M2 46L50 4 98 46" vector-effect="non-scaling-stroke"/></svg><div class="cal" id="cal" role="img" aria-label="A wall calendar for ${when(main,{month:'long'})} ${Y}">${calendarHTML()}</div></div>
     <div class="middark"></div><div class="spot" style="left:${BOW.x+40}px;top:${BOW.y}px"></div>
     <svg class="wsvg" aria-hidden="true"><defs><linearGradient id="gStreak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3DC" stop-opacity=".75"/><stop offset="1" stop-color="#FFF3DC" stop-opacity="0"/></linearGradient></defs>
-      <g id="tassel"></g>
-      <g id="bow"><path id="str" fill="none" stroke="#F6E6CA" stroke-width="2.6" stroke-linejoin="round"/><path id="limbA" fill="none" stroke="#2E0710" stroke-linecap="round" stroke-linejoin="round"/><path id="limbB" fill="none" stroke="#8E1C2C" stroke-linecap="round" stroke-linejoin="round"/><path id="limbC" fill="none" stroke="#E6C47F" stroke-linecap="round" stroke-linejoin="round"/><rect id="grip" fill="#5C0F1F" stroke="#E6C47F"/><g fill="#E6C47F"><circle id="tipL"/><circle id="tipR"/></g></g>
+      <g id="bow"><path id="str" fill="none" stroke="#EFE2C8" stroke-width="2" stroke-linejoin="round"/><g id="limbA">${bowImg('bow-a',44,608)}</g><g id="limbB">${bowImg('bow-b',756,610)}</g>${bowImg('bow-g',586,236)}</g>
       <g id="arw"><rect id="streak" x="-2.6" y="202" width="5.2" height="0" fill="url(#gStreak)"/>${ARROW(true)}</g>
       <circle id="ghost" fill="rgba(251,235,208,.25)" stroke="#FBEBD0" stroke-width="4" opacity="0"/></svg>`;
   // front: garlands, lanterns and petals passing close to the lens
@@ -589,7 +593,7 @@ const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(_){}};
 
 /* ---------- the range: a bow in the dark, a camera that rides with the arrow ---------- */
 const range=$('range'),cam=$('cam'),lyF=$('lyFar'),lyM=$('lyMid'),lyN=$('lyFront'),hang=$('hang'),aim=$('aim'),bowG=$('bow'),arw=$('arw'),ghost=$('ghost'),streak=$('streak'),ht=()=>$('ht');
-const limbs=['limbA','limbB','limbC'].map($),str=$('str'),grip=$('grip'),tipL=$('tipL'),tipR=$('tipR');
+const limbA=$('limbA'),limbB=$('limbB'),str=$('str');
 const WIDE='(min-width:900px) and (min-aspect-ratio:5/4)';
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),sm=x=>{x=clamp(x,0,1);return x*x*(3-2*x)},deg=a=>a*180/Math.PI;
 const rot=(x,y,a)=>({x:x*Math.cos(a)-y*Math.sin(a),y:x*Math.sin(a)+y*Math.cos(a)});
@@ -613,18 +617,13 @@ function finalCam(){
 function setCb(){if(wide())return;const f=finalCam(),c=$('cal'),p=wpos(c);range.style.setProperty('--cb',Math.round(VH/2+(p.y+c.offsetHeight-f.y)*f.k)+'px')}
 function layout(){
   VW=range.clientWidth;VH=range.clientHeight;if(!camS)camS=idleCam();
-  limbs[0].setAttribute('stroke-width',S*.06);limbs[1].setAttribute('stroke-width',S*.036);limbs[2].setAttribute('stroke-width',S*.008);
-  grip.setAttribute('x',-S*.08);grip.setAttribute('y',-S*.055);grip.setAttribute('width',S*.16);grip.setAttribute('height',S*.08);grip.setAttribute('rx',S*.02);grip.setAttribute('stroke-width',S*.012);
-  tipL.setAttribute('r',S*.02);tipR.setAttribute('r',S*.02);ghost.setAttribute('r',S*.07);
-  // the tassel under the grip: a gold thread and three marigolds
-  const tx0=BOW.x+S*.07,ty0=BOW.y+S*.04;$('tassel').innerHTML=`<path d="M${tx0} ${ty0}q30 70 26 150" fill="none" stroke="#E6C47F" stroke-width="3"/>${[0,1,2].map(i=>`<circle cx="${tx0+22+i*2}" cy="${ty0+92+i*26}" r="${14-i*2}" fill="${i%2?'#E58A10':'#F4A51C'}"/>`).join('')}<path d="M${tx0+26} ${ty0+150}l-7 26M${tx0+26} ${ty0+150}l0 30M${tx0+26} ${ty0+150}l7 26" stroke="#E6C47F" stroke-width="2.4"/>`;
+  ghost.setAttribute('r',S*.07);
   setCb();
 }
 function drawBow(p,v){
-  const tx=S/2-p*.17,ty=D+p*.3,cy=-S*.11+p*.05,gx=S*.08,hk=S*.045,hx=tx+S*.035;
-  const d=`M${-hx} ${ty-hk}Q${-tx-S*.004} ${ty-hk*.1} ${-tx} ${ty}Q${-tx*.62} ${cy} ${-gx} ${-S*.012}L${gx} ${-S*.012}Q${tx*.62} ${cy} ${tx} ${ty}Q${tx+S*.004} ${ty-hk*.1} ${hx} ${ty-hk}`;
-  limbs.forEach(l=>l.setAttribute('d',d));str.setAttribute('d',`M${-tx} ${ty}L0 ${D+p+v}L${tx} ${ty}`);
-  tipL.setAttribute('cx',-hx);tipL.setAttribute('cy',ty-hk);tipR.setAttribute('cx',hx);tipR.setAttribute('cy',ty-hk);
+  const f=BF0+p/P*BF1,turn=(t,c,a)=>{const r=rot(t.x-c.x,t.y-c.y,a);return{x:c.x+r.x,y:c.y+r.y}},a=turn(TPA,PVA,-f),b=turn(TPB,PVB,f);
+  limbA.setAttribute('transform',`rotate(${-deg(f)} ${PVA.x} ${PVA.y})`);limbB.setAttribute('transform',`rotate(${deg(f)} ${PVB.x} ${PVB.y})`);
+  str.setAttribute('d',`M${a.x} ${a.y}L0 ${D+p+v}L${b.x} ${b.y}`);
   bowG.setAttribute('transform',`translate(${BOW.x} ${BOW.y}) rotate(${deg(th)})`);
 }
 const setArrow=(x,y,a,len)=>{arw.setAttribute('transform',`translate(${x} ${y}) rotate(${deg(a)}) scale(${L/A})`);streak.setAttribute('height',len/(L/A))};
