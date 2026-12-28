@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ananya weds Arjun</title>
+<!-- a bow, an arrow and a palace: change the names, dates and venue in the WEDDING block in the script below, then this title and the link preview by hand -->
+<meta name="description" content="Draw the bow and follow the arrow. Ananya weds Arjun, Sunday, 21 February 2027, Jaipur.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iamyogeshmalkani.github.io/lakshya/">
+<meta property="og:title" content="Lakshya: Ananya weds Arjun">
+<meta property="og:description" content="Draw the bow. The arrow knows the date. Sunday, 21 February 2027, Jaipur.">
+<meta property="og:image" content="https://iamyogeshmalkani.github.io/lakshya/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#170D09">
+<link rel="icon" href="data:,">
+<link rel="preload" as="font" type="font/woff2" href="fonts/f14.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/f8.woff2" crossorigin>
+<style>
+/* IDEA    lakshya, the target. In the dark there is only a bow. Pull it, let go, and the camera rides with the arrow
+           through a palace: past its painted windows, over the dancing, under the lanterns, until time slows and the date
+           on a calendar hung in a carved arch takes the hit. Then the invitation, in the palace's own colours
+   PICTURE the peach palace windows from img/, the painted scenes and lamps from decor/, the arch, garland, corners,
+           lotus and couple from premium-video/, the shehnai couple and henna hands from guesswhat-video/ (small copies in lakshya/img/)
+   COLOUR  night (the dark before the shot), blush and ivory (the palace), crimson and gold (the calendar, the seals)
+   TYPE    Rozha One for names and figures, in both scripts; Tiro italic for the asides; Mukta for everything else
+   LAYOUT  the range (one screen, a camera over three layers), then a hero window, the families, a countdown, the path
+           of the arrow through each function, the venue, and a blessing sealed with the couple's crest */
+@font-face{font-family:Rozha;src:url(fonts/f12.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:Rozha;src:url(fonts/f14.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212;font-display:swap}
+@font-face{font-family:Tiro;font-style:italic;src:url(fonts/g12.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F;font-display:swap}
+@font-face{font-family:Mukta;font-weight:400;src:url(fonts/f3.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:Mukta;font-weight:400;src:url(fonts/f5.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212;font-display:swap}
+@font-face{font-family:Mukta;font-weight:600;src:url(fonts/f6.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:Mukta;font-weight:600;src:url(fonts/f8.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212;font-display:swap}
+@font-face{font-family:Mukta;font-weight:800;src:url(fonts/f9.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;font-display:swap}
+@font-face{font-family:Mukta;font-weight:800;src:url(fonts/f11.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212;font-display:swap}
+:root{--night:#170D09;--ivory:#FBF4E8;--blush:#F5E1D2;--peach:#EFC9AE;--crimson:#9E1B32;--maroon:#5C0F1F;--gold:#B88A3E;--gold2:#E6C47F;--ink:#3B2218;--line:#EBD7BE;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;font:400 17px/1.55 Mukta,sans-serif;color:var(--ink);background:var(--ivory);overflow-x:clip}
+html.shut,html.shut body{overflow:hidden}
+html.shut body{height:100%}
+[hidden]{display:none!important}
+p,h1,h2,h3,fieldset,legend{margin:0;padding:0;border:0}
+img{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a,button,label{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.rz{font-family:Rozha,serif;font-weight:400;line-height:1.05}
+.ti{font-family:Tiro,Georgia,serif;font-style:italic;font-weight:400}
+[lang=hi]{letter-spacing:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* =========== the range: a camera over three layers of a palace =========== */
+.range{position:relative;height:100vh;height:100svh;min-height:460px;overflow:hidden;background:var(--night);touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.range.drawing{cursor:grabbing}
+.range.done{touch-action:auto;cursor:auto;user-select:auto;-webkit-user-select:auto}
+.cam{position:absolute;inset:0;transform-origin:50% 50%;will-change:transform}
+.ly{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}
+.ly{will-change:transform}
+.range.crisp .cam,.range.crisp .ly{will-change:auto}
+/* animations pause while their part of the page is off screen */
+.off,.off *,.off *::before,.off *::after{animation-play-state:paused!important}
+.ly>*{position:absolute}
+.ly img,.hang img{max-width:none}
+/* far: the palace wall and its windows */
+.farwall{left:-2600px;top:-1600px;width:9400px;height:4400px;
+  background:linear-gradient(#2E1710 0 1350px,#7A3E2A 1350px 1420px,#C9A07F 1420px 1436px,transparent 1436px),
+  radial-gradient(circle at 50% 50%,rgba(184,138,62,.2) 0 7px,transparent 8px) 0 0/90px 90px,
+  radial-gradient(circle at 50% 50%,rgba(158,27,50,.1) 0 3px,transparent 4px) 45px 45px/90px 90px,#E9CDB8}
+.win{top:0;width:562px;height:1000px;box-shadow:0 0 0 14px #E2C2A8,0 0 0 18px #B88A3E,0 30px 60px rgba(60,20,10,.35)}
+.fardark{left:-2600px;top:-1600px;width:3900px;height:4400px;background:linear-gradient(90deg,var(--night) 75%,rgba(23,13,9,0))}
+/* mid: the floor, the guests, the wall with the calendar, and the bow */
+.floor{left:-3000px;top:1000px;width:12000px;height:1700px;background:linear-gradient(#B88A3E 0 6px,#EAD5C2 6px,#D7B7A0 500px,#BF9A82)}
+.ppl{z-index:2;filter:drop-shadow(0 18px 14px rgba(60,20,10,.25))}
+.dy{z-index:2;width:110px}
+.dy::after{content:'';position:absolute;left:50%;top:-30%;width:180%;height:180%;transform:translate(-50%,-30%);background:radial-gradient(circle,rgba(255,200,90,.45),rgba(255,200,90,0) 60%);animation:flick 1.8s ease-in-out infinite alternate}
+.dy img{width:100%}
+@keyframes flick{to{opacity:.55}}
+.wall{z-index:3;top:-1600px;width:5000px;height:2600px;
+  background:radial-gradient(circle at 50% 50%,rgba(184,138,62,.18) 0 8px,transparent 9px) 0 0/110px 110px,radial-gradient(ellipse at 800px 1900px,#FBEBDD,#EBCDB7 70%);
+  box-shadow:-40px 0 80px rgba(40,15,8,.45)}
+.wall::before{content:'';position:absolute;left:0;top:0;bottom:0;width:70px;background:repeating-linear-gradient(#9E1B32 0 26px,#B88A3E 26px 32px,#F3DDC3 32px 58px,#B88A3E 58px 64px);box-shadow:inset -8px 0 0 #B88A3E}
+.niche{z-index:4;-webkit-mask:url(img/arch-mask.webp) 0 0/100% 100%;mask:url(img/arch-mask.webp) 0 0/100% 100%;background:radial-gradient(ellipse at 50% 45%,#F7E4D4,#E2BFA6 75%)}
+.arch{z-index:5}
+.lan{z-index:5;transform-origin:50% 0;animation:sway 4s ease-in-out infinite alternate}
+.lan.b{animation-delay:-2s}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+.middark{z-index:7;left:-3000px;top:-2000px;width:4300px;height:5000px;background:linear-gradient(90deg,var(--night) 76%,rgba(23,13,9,0))}
+.spot{z-index:7;width:1700px;height:1700px;margin:-850px 0 0 -850px;background:radial-gradient(circle,rgba(255,206,150,.2),rgba(255,206,150,.06) 40%,rgba(255,206,150,0) 62%);pointer-events:none}
+.wsvg{z-index:8;left:0;top:0;width:1px;height:1px;overflow:visible}
+/* front: lanterns, garlands and petals that pass close to the lens */
+.flan{width:210px;transform-origin:50% 0;animation:sway 3.4s ease-in-out infinite alternate}
+.ftor{width:620px}
+.fp{animation:drift 6s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(40px,60px) rotate(140deg)}}
+
+/* the calendar, hung in the arch */
+.hang{z-index:6;width:640px;transform-origin:50% -46px}
+.hang .cord{position:absolute;left:27%;width:46%;top:-46px;height:46px;overflow:visible}
+.hang .cord path{fill:none;stroke:#8A5A2B;stroke-width:3}
+.hang .nail{position:absolute;left:50%;top:-56px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FBE3A1,#B9822A 60%,#6E4612);box-shadow:0 3px 4px rgba(0,0,0,.4)}
+.hang.swing{animation:swing 1.5s cubic-bezier(.3,.6,.4,1)}
+@keyframes swing{12%{transform:rotate(2.4deg)}30%{transform:rotate(-1.7deg)}50%{transform:rotate(1deg)}72%{transform:rotate(-.4deg)}}
+.cal{position:relative;container-type:inline-size;background:#FFFBF2;color:var(--ink);border-radius:3px 3px 6px 6px;box-shadow:0 30px 50px -18px rgba(60,20,10,.55),0 4px 8px rgba(60,20,10,.2)}
+.cal .bind{height:5cqw;border-radius:3px 3px 0 0;background:radial-gradient(circle at 50% 58%,#E7C9B2 0 .85cqw,transparent .95cqw) 1.6cqw 0/4.6cqw 100% repeat-x,linear-gradient(#4A2A1E,#2E1810)}
+.cal .head{display:flex;align-items:flex-end;justify-content:space-between;gap:3cqw;background:var(--crimson);color:#FBEBD0;padding:3cqw 4.4cqw 2.2cqw}
+.cal .m{font-size:11.5cqw;line-height:1}
+.cal .r{text-align:right}
+.cal .hm{display:block;font-size:6.4cqw;line-height:1.15;color:var(--gold2)}
+.cal .y{display:block;font:800 3.5cqw/1.2 Mukta,sans-serif;letter-spacing:.24em;margin-right:-.24em}
+.cal .bunting{height:2.6cqw;background:conic-gradient(from 135deg at 50% 0,var(--gold) 0 90deg,transparent 0) 0 0/5.2cqw 100% repeat-x}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);padding:1.4cqw 1.6cqw .9cqw;text-align:center}
+.wk span{display:block;font:600 3.2cqw/1.15 Mukta,sans-serif}
+.wk small{display:block;font:800 1.9cqw/1.25 Mukta,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.6}
+.wk .su{color:var(--crimson)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);margin:0 1.6cqw 2.4cqw;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.d{position:relative;height:11.8cqw;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding-top:1cqw}
+.d b{font:400 6.4cqw/1 Rozha,serif;position:relative;z-index:1}
+.d.su b{color:var(--crimson)}
+.d.x{background:repeating-linear-gradient(135deg,transparent 0 1.2cqw,rgba(184,138,62,.08) 1.2cqw 1.5cqw)}
+.d .lb{position:relative;z-index:1;font:800 1.6cqw/1.12 Mukta,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--crimson);margin-top:.35cqw;max-width:100%;padding:0 .3cqw;text-align:center;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;opacity:0;transition:opacity .5s .7s}
+.done .d .lb{opacity:1}
+.d.on::after{content:'';position:absolute;left:50%;top:8.6cqw;width:1.3cqw;height:1.3cqw;margin-left:-.65cqw;border-radius:50%;background:var(--gold);transition:opacity .3s}
+.done .d.on::after{opacity:0}
+.d.aim{z-index:3}
+.ring{position:absolute;z-index:2;left:50%;top:4.2cqw;width:12.6cqw;height:8.2cqw;transform:translate(-50%,-50%) rotate(-6deg);overflow:visible;pointer-events:none}
+.ring path{fill:none;stroke:var(--crimson);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.done .ring path{stroke-dashoffset:0;transition:stroke-dashoffset .65s cubic-bezier(.6,0,.3,1) .25s}
+.stuck{position:absolute;z-index:7;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none}
+.pt{position:absolute;z-index:8;pointer-events:none}
+
+/* overlays on the range */
+.vig{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(ellipse 70% 62% at 50% 52%,rgba(23,13,9,0) 40%,rgba(23,13,9,.85));transition:opacity .8s}
+.flash{position:absolute;inset:0;z-index:4;pointer-events:none;background:#FFF6E6;opacity:0}
+.bar{position:absolute;z-index:7;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(4px + env(safe-area-inset-top,0px)) 14px 0 16px;font:800 12px/1.2 Mukta,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(251,235,208,.7);transition:color .8s}
+.done .bar{color:rgba(92,15,31,.75)}
+.bar .skip{color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 4px}
+.done .bar .skip{visibility:hidden}
+.title{position:absolute;z-index:5;left:0;right:0;top:calc(12% + env(safe-area-inset-top,0px));text-align:center;color:#FBEBD0;pointer-events:none;transition:opacity .5s,transform .7s}
+.title .hi{font-size:clamp(42px,11vw,66px);color:var(--gold2);line-height:1.2}
+.title .tt{font:400 clamp(18px,4.6vw,22px)/1.3 Tiro,Georgia,serif;font-style:italic;opacity:.85;margin-top:2px;padding:0 24px}
+.flying .title,.done .title{opacity:0;transform:translateY(-20px)}
+.hint{position:absolute;z-index:5;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom,0px));padding:0 20px;text-align:center;font:600 16.5px/1.3 Mukta,sans-serif;color:#FBEBD0;pointer-events:none;transition:opacity .25s}
+.hint small{display:block;font:800 11.5px/1.4 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:2px}
+.drawing .hint,.flying .hint,.done .hint{opacity:0}
+.kb{position:absolute;z-index:8;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);min-height:44px;padding:8px 16px;border:2px solid #FBEBD0;background:var(--night);color:#FBEBD0;font:800 14px/1.2 Mukta,sans-serif}
+.kb:not(:focus-visible){width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}
+.done .kb,.flying .kb{display:none}
+.after{position:absolute;z-index:6;left:0;right:0;top:calc(var(--cb,55%) + 14px);bottom:calc(20px + env(safe-area-inset-bottom,0px));padding:0 20px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:var(--maroon);opacity:0;transform:translateY(18px);pointer-events:none;transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.after.on{opacity:1;transform:none;pointer-events:auto}
+.after::before{content:'';position:absolute;z-index:-1;left:0;right:0;top:-14px;bottom:calc(-20px - env(safe-area-inset-bottom,0px));background:linear-gradient(rgba(249,236,225,0),rgba(249,236,225,.9) 26%,#F9ECE1 60%)}
+.after .k{font:800 12px/1.3 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8A5A2B}
+.after .nm{font-size:clamp(34px,10.5vw,58px);margin:6px 0 4px;color:var(--crimson);text-shadow:0 2px 0 rgba(255,250,240,.7)}
+.after .nm i{font:400 .55em/1 Tiro,Georgia,serif;font-style:italic;color:var(--gold);margin:0 .22em}
+.after .dt{font:600 16px/1.35 Mukta,sans-serif;margin-bottom:16px}
+
+/* =========== shared pieces of the invitation =========== */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px 8px;border:1.5px solid currentColor;border-radius:999px;background:none;font:800 13.5px/1.2 Mukta,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:inherit;text-align:center}
+.bt.p{background:var(--crimson);border-color:var(--crimson);color:#FBEBD0;box-shadow:0 0 0 3px var(--ivory),0 0 0 4.5px var(--gold)}
+.bt.p:active{transform:translateY(1px)}
+.bt.g{border-color:var(--gold2);color:var(--gold2)}
+.bt.wide{width:100%}
+.k{display:block;font:800 12px/1.4 Mukta,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.sec{position:relative;padding:76px 22px}
+.sec h2{font-size:clamp(36px,10vw,58px);color:var(--crimson);margin-top:8px}
+.ctr{text-align:center}
+.in{position:relative;max-width:640px;margin:0 auto}
+.fam .in,.count .in,.ven .in,.fin .in{position:static}
+.sub{margin:12px auto 0;max-width:34ch}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.seen{opacity:1;transform:none}
+.paper{background:url(img/ivory.webp) 50% 50%/cover,var(--ivory)}
+
+/* hero: a palace window with the names in its sky */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;background:var(--blush);overflow:hidden}
+.hcard{position:relative;width:100%;min-height:100svh;overflow:hidden}
+.hcard .hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;transform:scale(1.07);transition:transform 7s cubic-bezier(.2,.6,.2,1)}
+.hcard.seen .hbg{transform:none}
+.htx{position:absolute;left:20%;right:20%;top:calc(19.5% + env(safe-area-inset-top,0px));text-align:center;color:var(--maroon)}
+.htx .ga{font:400 clamp(14px,3.8vw,19px)/1.3 Rozha,serif;color:var(--crimson)}
+.htx .kick{font:800 clamp(9.5px,2.6vw,12px)/1.4 Mukta,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7A4A22;margin-top:clamp(6px,1.4vh,14px)}
+.htx h1{margin-top:clamp(6px,1.4vh,14px);color:var(--crimson);font-weight:400}
+.htx .n{display:block;white-space:nowrap;font-size:72px;line-height:1.02}
+.htx .amp{display:block;font:400 clamp(26px,7vw,40px)/1 Tiro,Georgia,serif;font-style:italic;color:var(--gold);margin:2px 0 4px}
+.htx .hd{margin-top:clamp(10px,2.2vh,20px);font:800 clamp(10.5px,2.9vw,13px)/1.6 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.hgar{position:absolute;left:0;right:0;top:0;height:46px;background:url(img/garland.webp) 50% 0/auto 46px repeat-x;filter:drop-shadow(0 4px 4px rgba(90,30,10,.25))}
+.scroll{position:absolute;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);font:800 11px/1 Mukta,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FBEBD0;text-shadow:0 1px 3px rgba(60,20,10,.7)}
+.scroll::after{content:'';display:block;width:1.5px;height:26px;margin:8px auto 0;background:currentColor;transform-origin:top;animation:drop 1.6s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* families */
+.fam{padding:90px 24px 80px;overflow:hidden}
+.crn{position:absolute;width:min(28vw,150px);pointer-events:none}
+.crn.tl{left:6px;top:6px}.crn.tr{right:6px;top:6px;transform:scaleX(-1)}.crn.bl{left:6px;bottom:6px;transform:scaleY(-1)}.crn.br{right:6px;bottom:6px;transform:scale(-1)}
+.fam .lead{font-size:clamp(22px,6vw,30px);color:var(--maroon)}
+.fam .cpl{width:min(64vw,290px);margin:20px auto 4px;mix-blend-mode:multiply;-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+.sides{display:grid;gap:22px;justify-items:center;margin-top:10px}
+.side .nm{font-size:clamp(40px,11vw,56px);color:var(--crimson);margin:2px 0 6px}
+.side p{max-width:30ch;margin-inline:auto}
+.side b{font-weight:600}
+.side .el{font-size:15px;opacity:.7;margin-top:4px}
+.sides .lotus{width:86px}
+.fam .req{max-width:30ch;margin:30px auto 0;font-size:clamp(19px,5vw,23px);color:var(--maroon);line-height:1.4}
+.fam .div{width:150px;margin:24px auto 0}
+
+/* countdown */
+.count{background:url(img/crimson.webp) 50% 50%/cover,var(--crimson);color:#FBEBD0;text-align:center;padding:76px 16px}
+.count .gar{position:absolute;left:0;right:0;height:40px;background:url(img/garland.webp) 50% 0/auto 40px repeat-x}
+.count .gar.t{top:-4px}.count .gar.b{bottom:-4px;transform:scaleY(-1)}
+.count .k{color:var(--gold2)}
+.cd{display:flex;justify-content:center;gap:clamp(6px,3vw,26px);margin-top:18px}
+.cd div{min-width:clamp(70px,20vw,116px);padding:14px 4px 12px;border:1px solid rgba(230,196,127,.6);box-shadow:inset 0 0 0 4px rgba(120,16,34,.5),inset 0 0 0 5px rgba(230,196,127,.35);border-radius:999px 999px 10px 10px}
+.cd b{display:block;font-size:clamp(34px,10vw,58px);color:var(--gold2);line-height:1.1}
+.cd span{display:block;font:800 10px/1.3 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.cd i{display:block;font:600 13px/1.3 Mukta,sans-serif;font-style:normal;letter-spacing:0;opacity:.75}
+.count .sm{margin-top:20px;font-size:16px}
+.count .sm .ti{font-size:20px}
+
+/* the path of the arrow */
+.evs{background:linear-gradient(var(--blush),#F9EADF 40%,var(--blush));padding-bottom:90px}
+.track{position:relative;margin:54px auto 0;max-width:1060px;padding-left:46px}
+.line{position:absolute;left:18px;top:0;bottom:0;width:0;border-left:2px dashed rgba(184,138,62,.7)}
+.flyer{position:absolute;left:19px;top:0;width:1px;height:1px;overflow:visible;z-index:3}
+.ev{position:relative;margin-bottom:64px}
+.ev:last-child{margin-bottom:0}
+.node{position:absolute;left:-41px;top:26px;width:28px;height:28px;border-radius:50%;background:var(--ivory);box-shadow:inset 0 0 0 2px var(--gold),inset 0 0 0 7px var(--ivory),inset 0 0 0 9px var(--gold);transition:background .3s,box-shadow .3s}
+.ev.hit .node{background:var(--crimson);box-shadow:inset 0 0 0 2px var(--gold),inset 0 0 0 7px #FBEBD0,inset 0 0 0 9px var(--crimson),0 0 0 6px rgba(158,27,50,.15)}
+.card{background:var(--ivory);border-radius:8px;box-shadow:0 1px 0 var(--line),0 24px 40px -26px rgba(92,15,31,.45);padding:16px 16px 22px;position:relative}
+.card::before{content:'';position:absolute;inset:6px;border:1px solid rgba(184,138,62,.45);border-radius:5px;pointer-events:none}
+.win2{position:relative;width:min(100%,330px);margin:0 auto;aspect-ratio:640/974}
+.win2 .art{position:absolute;inset:0;-webkit-mask:url(img/arch-mask.webp) 0 0/100% 100%;mask:url(img/arch-mask.webp) 0 0/100% 100%;background:radial-gradient(ellipse at 50% 40%,#FFF8EE,#F2DCC6);overflow:hidden}
+.win2 .art>img.bg{position:absolute;left:-2%;top:-3%;width:104%;height:106%;max-width:none;object-fit:cover;object-position:50% 62%}
+.win2 .fig{position:absolute;left:50%;bottom:6%;width:88%;transform:translateX(-50%);filter:drop-shadow(0 10px 10px rgba(60,20,10,.28))}
+.win2.solo .fig{width:70%;bottom:15%}
+.win2 .frm{position:absolute;inset:0;width:100%;height:100%}
+.seal{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:84px;height:84px;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 40% 35%,#C02A43,var(--crimson) 55%,#7A1226);color:#FBEBD0;box-shadow:0 0 0 3px #F6E2C0,0 0 0 5px var(--gold),0 8px 14px rgba(92,15,31,.35)}
+.seal b{display:block;font-size:34px;line-height:.9}
+.seal small{display:block;font:800 10px/1.2 Mukta,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.etx{text-align:center;padding:34px 6px 0}
+.etx .day{font:800 12.5px/1.4 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.etx h3{font-size:clamp(34px,9vw,44px);color:var(--crimson);margin-top:4px}
+.etx .x{margin:10px auto 0;max-width:34ch}
+.dress{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:6px 14px 5px;border-radius:999px;background:var(--blush);font-size:15px;text-align:left}
+.dress b{font-weight:800}
+.sw{display:inline-flex;flex:none}
+.sw i{width:15px;height:15px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--ivory);margin-left:-4px}
+.sw i:first-child{margin-left:0}
+.etx .ft{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px;color:var(--crimson)}
+.sch{margin:18px auto 0;max-width:340px;text-align:left}
+.sch div{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed rgba(184,138,62,.55)}
+.sch b{font-weight:800;color:var(--crimson)}
+
+/* venue */
+.ven{overflow:hidden}
+.ven .vl{position:absolute;top:-64px;width:clamp(50px,12.5vw,120px);transform-origin:50% 0;animation:sway 4.4s ease-in-out infinite alternate;z-index:1}
+.ven .vl.l{left:3vw}.ven .vl.r{right:3vw;animation-delay:-2.2s}
+.vgrid{display:grid;gap:30px;justify-items:center;margin-top:30px}
+.ven .vwin{width:min(76vw,320px)}
+.ven .vn{font-size:clamp(32px,8.6vw,44px);color:var(--crimson)}
+.ven .va{margin-top:6px;font-weight:600}
+.ven .vt{opacity:.75;margin:10px auto 0;max-width:34ch;font-size:15.5px}
+.ven .ft{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px;color:var(--crimson)}
+
+
+/* blessing */
+.fin{background:url(img/crimson.webp) 50% 50%/cover,var(--crimson);color:#FBEBD0;text-align:center;padding:84px 22px 120px;overflow:hidden}
+.fin .gar{position:absolute;left:0;right:0;top:-4px;height:42px;background:url(img/garland.webp) 50% 0/auto 42px repeat-x}
+.fin .shn{width:min(68vw,290px);margin:0 auto;filter:drop-shadow(0 18px 20px rgba(0,0,0,.35))}
+.fin .hi{font-size:clamp(28px,8vw,44px);color:var(--gold2);line-height:1.4;margin-top:20px}
+.fin .b{max-width:32ch;margin:14px auto 0}
+.fin .fm{margin-top:14px;font:800 12.5px/1.5 Mukta,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.diyas{display:flex;justify-content:center;gap:clamp(10px,4vw,30px);margin-top:34px}
+.diyas span{position:relative;width:clamp(44px,11vw,64px)}
+.diyas span::before{content:'';position:absolute;left:-35%;top:-55%;width:170%;height:170%;background:radial-gradient(circle,rgba(255,200,90,.5),rgba(255,200,90,0) 62%);animation:flick 1.6s ease-in-out infinite alternate}
+.diyas span:nth-child(2n)::before{animation-delay:-.8s}
+.diyas img{position:relative;width:100%}
+.fin .again{margin-top:34px}
+
+/* the ornaments: falling petals, hanging flower strings, bells, jhumkas, the kolam and the alpona */
+.rain{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.rain i{position:absolute;top:-50px;width:var(--s);height:var(--s);background:var(--u) 50% 50%/contain no-repeat;animation:fallA var(--d) linear var(--t) infinite;opacity:.9}
+.rain i:nth-child(2n){animation-name:fallB}
+@keyframes fallA{to{transform:translate(50px,1400px) rotate(600deg)}}
+@keyframes fallB{to{transform:translate(-50px,1400px) rotate(-560deg)}}
+.strs{position:absolute;top:-6px;z-index:3;display:flex;align-items:flex-start;gap:clamp(2px,1vw,8px);pointer-events:none}
+.strs.l{left:clamp(4px,2vw,30px)}.strs.r{right:clamp(4px,2vw,30px);flex-direction:row-reverse}
+.strs img{max-width:none;width:var(--w);transform-origin:50% 0;animation:sway 3.6s ease-in-out infinite alternate}
+.strs img:nth-child(2){animation-delay:-1.3s}.strs img:nth-child(3){animation-delay:-2.4s}
+.bells{position:absolute;left:50%;top:-4px;width:min(92%,760px);transform:translateX(-50%);pointer-events:none;z-index:3;filter:drop-shadow(0 6px 6px rgba(60,20,10,.2))}
+.jh{position:absolute;top:22px;width:clamp(30px,8vw,52px);transform-origin:50% 0;animation:sway 3s ease-in-out infinite alternate;z-index:3}
+.jh.l{left:clamp(14px,8vw,120px)}.jh.r{right:clamp(14px,8vw,120px);animation-delay:-1.5s}
+.wm{position:absolute;pointer-events:none;z-index:0}
+.spin{animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.evs .in{position:static}
+.evs .k,.evs h2,.evs .sub,.count .k,.cd,.count .sm,.fam .lead,.sides,.fam .req,.fin .hi,.fin .b,.fin .fm,.diyas,.fin .again{position:relative;z-index:1}
+
+/* invocation: Ganesha between two lamps */
+.inv{position:relative;padding-top:clamp(110px,24vw,170px)}
+.inv .gw{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,5vw,40px)}
+.inv .gw::before{content:'';position:absolute;left:50%;top:44%;width:min(70vw,300px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(230,196,127,.55),rgba(230,196,127,.18) 45%,rgba(230,196,127,0) 68%)}
+.inv .gn{position:relative;width:min(40vw,170px);filter:drop-shadow(0 12px 14px rgba(92,15,31,.25))}
+.inv .ds{position:relative;width:clamp(34px,9vw,54px);margin-bottom:6px}
+.inv .ds::after{content:'';position:absolute;left:50%;top:-6%;width:90%;aspect-ratio:1;transform:translate(-50%,-30%);background:radial-gradient(circle,rgba(255,196,90,.6),rgba(255,196,90,0) 65%);animation:flick 1.7s ease-in-out infinite alternate}
+.inv .om{font-size:clamp(22px,6vw,30px);color:var(--crimson);margin-top:16px}
+.inv .sl{max-width:30ch;margin:8px auto 0;font:600 15px/1.65 Mukta,sans-serif;color:#7A4A22}
+.knot{display:block;width:min(70%,300px);margin:26px auto 30px}
+.fam .royal{position:relative;width:min(70vw,300px);margin:18px auto 0}
+.fam .royal img{position:relative;width:100%;filter:drop-shadow(0 18px 16px rgba(92,15,31,.22))}
+.fam .royal .wm{left:50%;top:52%;width:150%;transform:translate(-50%,-50%);opacity:.11}
+.side .ic{display:block;height:54px;width:auto;margin:0 auto 8px;filter:drop-shadow(0 6px 5px rgba(60,20,10,.2))}
+.count .wm{left:50%;top:50%;width:min(90vw,520px);margin:calc(min(90vw,520px)/-2) 0 0 calc(min(90vw,520px)/-2);opacity:.13}
+.evs{overflow:hidden}
+.evs::before{content:'';position:absolute;inset:0;background:url(decor/alpona.webp) 50% 160px/min(110vw,620px) auto repeat-y;opacity:.05;pointer-events:none}
+.card .cc{position:absolute;width:52px;pointer-events:none;z-index:2}
+.card .cc.a{left:2px;top:2px}.card .cc.b{right:2px;top:2px;transform:scaleX(-1)}
+.fin .halo{position:relative;width:min(80vw,380px);margin:0 auto}
+.fin .halo .wm{left:50%;top:50%;width:112%;transform:translate(-50%,-50%);opacity:.3;filter:brightness(1.3)}
+.fin .halo .shn{position:relative}
+
+/* the commissioned pieces: crest, jharokha, elephants, baraat, bow and quiver, peacocks */
+.win2.jk{width:min(100%,310px);aspect-ratio:640/1075}
+.win2.jk .art{inset:31.04% 21.96% 19.01% 21.82%;-webkit-mask:url(img/jharokha-mask.webp) 0 0/100% 100%;mask:url(img/jharokha-mask.webp) 0 0/100% 100%}
+.win2.jk .art>img.bg{object-position:50% 70%}
+.win2.jk .fig{width:96%;bottom:1%}
+.win2.jk.solo .fig{width:88%;bottom:5%}
+.win2.jk .seal{bottom:-10px}
+.pea{display:block;width:min(100%,640px);margin:30px auto 0}
+.bowst{position:relative;z-index:1;display:block;width:min(66vw,310px);margin:4px auto 10px;filter:drop-shadow(0 16px 18px rgba(0,0,0,.4))}
+.baraat{position:relative;z-index:1;overflow:hidden;height:clamp(84px,25vw,170px);margin:64px calc(50% - 50vw) 22px}
+.baraat img{height:100%;width:auto;max-width:none;animation:march 42s linear -16s infinite}
+@keyframes march{from{transform:translateX(-100%)}to{transform:translateX(100vw)}}
+.ele{position:relative;width:min(94vw,600px);margin:44px auto 0}
+.ele img{width:100%}
+.ele .kl{position:absolute;left:50%;bottom:3%;width:15%;transform:translateX(-50%)}
+.crest{position:relative;z-index:1;width:min(60vw,250px);margin:34px auto 0;container-type:inline-size}
+.crest img{width:100%;filter:drop-shadow(0 12px 14px rgba(92,15,31,.28))}
+.crest .mono{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:17cqw;line-height:1;color:var(--crimson);white-space:nowrap}
+.crest .mono i{font:400 .55em/1 Tiro,Georgia,serif;font-style:italic;color:var(--gold);margin:0 .08em;vertical-align:.18em}
+
+.snd{position:fixed;z-index:9;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));min-height:44px;padding:8px 16px 6px;background:var(--crimson);border:0;border-radius:999px;color:#FBEBD0;font:800 13px/1.2 Mukta,sans-serif;letter-spacing:.06em;box-shadow:0 0 0 2px #F6E2C0,0 0 0 3.5px var(--gold),0 6px 14px rgba(0,0,0,.3)}
+.snd .b,.snd[aria-pressed=true] .a{display:none}
+.snd[aria-pressed=true] .b{display:inline}
+.shut .snd{display:none}
+.top .snd{top:calc(8px + env(safe-area-inset-top,0px));bottom:auto}
+
+@media(max-height:700px){.after .nm{font-size:clamp(28px,8.5vw,40px)}.after .dt{margin-bottom:10px;font-size:15px}.after .k{display:none}.title{top:8%}}
+/* a squarer screen: the hero becomes a framed window on a blurred copy of itself */
+@media(min-aspect-ratio:5/8){
+  .hero::before{content:'';position:absolute;inset:-60px;background:url(img/win-invite.webp) 50% 50%/cover;filter:blur(34px) saturate(.9);opacity:.75}
+  .hcard{width:min(92vw,56.25svh);min-height:0;aspect-ratio:9/16;margin:3svh 0;border-radius:6px;box-shadow:0 40px 80px -30px rgba(92,15,31,.6),0 0 0 6px rgba(251,244,232,.7)}
+  .hgar{display:none}
+}
+@media(min-width:900px){
+  .sec{padding:100px 40px}
+  .sides{grid-template-columns:1fr auto 1fr;align-items:start;max-width:900px;margin-inline:auto}
+  .fam .in{max-width:960px}
+  .track{padding-left:0}
+  .line{left:50%;margin-left:-1px}
+  .flyer{left:50%}
+  .ev{width:calc(50% - 56px);margin-bottom:-40px}
+  .ev.r{margin-left:auto}
+  .ev:last-child{margin-bottom:0}
+  .ev .node{left:auto;right:-70px}
+  .ev.r .node{right:auto;left:-70px}
+  .card .win2.jk{width:250px}
+  .vgrid{grid-template-columns:auto 1fr;justify-items:start;align-items:center;max-width:820px;margin-inline:auto;gap:56px;text-align:left}
+  .ven .vt{margin-left:0}.ven .ft{justify-content:flex-start}
+}
+/* a wide screen: the calendar's final frame on the right, the names on the left */
+@media(min-width:900px) and (min-aspect-ratio:5/4){
+  .after{left:5vw;right:auto;width:min(40vw,540px);top:50%;bottom:auto;transform:translateY(-50%);display:block;text-align:left;transition:opacity .7s}
+  .after.on{transform:translateY(-50%)}
+  .after .nm{font-size:clamp(44px,5vw,76px)}
+  .after::before{left:-8vw;right:-6vw;top:-60px;bottom:-60px;background:radial-gradient(ellipse 60% 55% at 45% 50%,rgba(249,236,225,.94) 45%,rgba(249,236,225,0))}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head>
+<body>
+<script>document.documentElement.classList.add('shut')</script>
+<section class="range" id="range" aria-label="A bow in the dark. Pull the string back and let go">
+  <div class="cam" id="cam"><div class="ly" id="lyFar"></div><div class="ly" id="lyMid"></div><div class="ly" id="lyFront"></div></div>
+  <div class="vig" id="vig"></div><div class="flash" id="flash"></div>
+  <div class="bar"><span id="who2"></span><a class="skip" id="skip" href="#invite">Skip the game</a></div>
+  <div class="title" id="title"></div>
+  <p class="hint" id="hint"></p>
+  <button class="kb" id="fire" type="button">Shoot the arrow</button>
+  <div class="after" id="after"></div>
+</section>
+
+<main id="main" inert>
+  <section class="hero" id="invite" aria-label="Invitation"><div class="hcard rv" id="hcard"></div></section>
+  <section class="sec fam paper ctr" aria-label="The families"><div class="in" id="fam"></div></section>
+  <section class="sec count" aria-label="Countdown"><div class="in" id="count"></div></section>
+  <section class="sec evs ctr" aria-labelledby="evh"><div class="in" style="max-width:1060px" id="evs"></div></section>
+  <section class="sec ven paper ctr" aria-labelledby="vnh"><div class="in" style="max-width:900px" id="ven"></div></section>
+  <section class="sec fin" aria-label="Blessing"><div class="in" id="fin"></div></section>
+</main>
+<button class="snd" id="mbtn" type="button" aria-pressed="false" aria-label="Play the music"><span class="a">♪ Music</span><span class="b">❚❚ Pause</span></button>
+<audio id="music" src="audio/song2.m4a" preload="none" loop></audio>
+
+<script>
+const WEDDING={
+  bride:'Ananya',
+  groom:'Arjun',
+  brideParents:'Smt. Meera & Shri Alok Mathur',
+  brideElders:'granddaughter of Smt. Kamla & Late Shri Ramesh Chandra Mathur',   // empty hides the line
+  groomParents:'Smt. Kavita & Shri Sanjay Bhargava',
+  groomElders:'grandson of Smt. Shanti & Shri Gopal Krishna Bhargava',
+  families:['Mathur','Bhargava'],                    // the bride's family first
+  town:'Jaipur',
+  venue:{name:'Venue Name',address:'Venue address, Jaipur, Rajasthan',note:'Parking inside the gate. Follow the marigolds from the main road.'},   // add map:'https://maps.app.goo.gl/...' for an exact pin
+  // the functions, in the order they happen. 'cal' is start/end in Indian time (YYYYMMDDTHHMMSS); every printed day and date comes from it.
+  // 'main' marks the wedding: the calendar shows its month and the arrow lands on its day. 'short' (optional) is the word written on the calendar.
+  // 'art' is the palace window behind the function (empty for plain ivory), 'pic' the painting in front of it, 'colours' the dress-code swatches
+  events:[
+    {key:'mehendi',title:'Mehendi',time:'4 pm',cal:'20270219T160000/20270219T200000',art:'',pic:'img/henna.webp',colours:['#3E7C3A','#E86A9A'],
+      text:'Henna, chai and the aunties’ best stories. Come with empty hands; you will leave with full ones.',dress:'Greens and pinks'},
+    {key:'haldi',title:'Haldi',time:'10 am',cal:'20270220T100000/20270220T130000',art:'img/win-haldi.webp',pic:'decor/in-haldi.webp',colours:['#F2B705','#F7DC6F'],
+      text:'Turmeric for the bride, and for anyone standing too close to her.',dress:'Yellow, and nothing you love too much'},
+    {key:'sangeet',title:'Sangeet',time:'7.30 pm',cal:'20270220T193000/20270220T235900',art:'img/win-sangeet.webp',pic:'decor/in-naach.webp',colours:['#6C2A8C','#D4A82A'],
+      text:'Both families have been practising for weeks. Only one of them will admit it.',dress:'Something you can dance in'},
+    {key:'vivah',title:'Shubh Vivah',short:'Vivah',time:'7 pm',cal:'20270221T190000/20270222T020000',art:'img/win-vivah.webp',pic:'decor/in-pheras.webp',colours:['#9E1B32','#E6C47F'],main:true,
+      text:'The day the arrow found. Seven rounds of the fire, and a lifetime after.',sched:[['7 pm','The baraat arrives'],['8 pm','Varmala'],['8.30 pm','Dinner'],['11 pm','Phere'],['Late','Vidaai']],dress:'Your festive best'},
+  ],
+  aimHi:'लक्ष्य',                                    // the word over the bow: "the target"
+  aimLine:'One arrow. One date. Let it fly.',
+  aimEn:'Every arrow finds this day.',
+  blessingHi:'आपका आशीर्वाद ही हमारा लक्ष्य है।',
+  blessing:'Your blessings are the only thing we are aiming for. Please come and give them in person.',
+};
+
+/* ---------- helpers: text, dates, calendar file, links, music ---------- */
+const $=id=>document.getElementById(id),W=WEDDING,q=encodeURIComponent,H=document.documentElement;
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ven=e=>e.venue||W.venue;
+const maps=v=>v.map||`https://www.google.com/maps/search/?api=1&query=${q(v.name+', '+v.address)}`;
+// every date on the page is read from the 'cal' times, so day, date and calendar can never disagree
+const when=(e,o)=>{const a=e.cal;return new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',...o}).format(Date.UTC(+a.slice(0,4),+a.slice(4,6)-1,+a.slice(6,8)))};
+const dayOf=e=>when(e,{weekday:'long'}),dateOf=e=>`${when(e,{day:'numeric'})} ${when(e,{month:'long'})}`,yearOf=e=>when(e,{year:'numeric'});
+const main=W.events.find(e=>e.main)||W.events[W.events.length-1];
+const ord=n=>n+(n%100>10&&n%100<14?'th':({1:'st',2:'nd',3:'rd'})[n%10]||'th');
+// the .ics: 'cal' is Indian time, written out in UTC so every calendar app reads it the same way
+function icsText(evs){
+  const utc=t=>new Date(Date.UTC(+t.slice(0,4),+t.slice(4,6)-1,+t.slice(6,8),+t.slice(9,11),+t.slice(11,13))-330*6e4).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const x=t=>String(t).replace(/([,;\\])/g,'\\$1').replace(/\n/g,'\\n'),now=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const fold=l=>{const o=[];let s='',n=0;for(const c of l){const b=new TextEncoder().encode(c).length;if(n+b>73){o.push(s);s=' ';n=1}s+=c;n+=b}o.push(s);return o.join('\r\n')};
+  const ev=e=>{const [a,b]=e.cal.split('/'),v=ven(e);return ['BEGIN:VEVENT',`UID:${e.key}-${a}@shubhstudios`,`DTSTAMP:${now}`,`DTSTART:${utc(a)}`,`DTEND:${utc(b)}`,`SUMMARY:${x(e.title+': '+W.bride+' & '+W.groom)}`,`LOCATION:${x(v.name+', '+v.address)}`,`DESCRIPTION:${x([e.time,e.dress].filter(Boolean).join('. '))}`,'END:VEVENT']};
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Shubh Studios//Wedding invitation//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH',...evs.flatMap(ev),'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n';
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-ics]');if(!b)return;e.preventDefault();
+  const k=b.dataset.ics,evs=k==='all'?W.events:W.events.filter(v=>v.key===k);
+  const u=URL.createObjectURL(new Blob([icsText(evs)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');
+  a.href=u;a.download=`${W.bride}-${W.groom}-${k==='all'?'wedding':k}.ics`.replace(/\s+/g,'-').toLowerCase();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+});
+// a line of lettering is set as large as its measure allows, so a long name still fits
+function fit(el,max,min=12){el.style.fontSize=max+'px';const w=el.clientWidth,s=el.scrollWidth;if(s>w)el.style.fontSize=Math.max(min,Math.floor(max*w/s*.985))+'px'}
+// music: nothing loads until the first tap; the button always tells the truth
+const music=$('music'),mbtn=$('mbtn');let muted=false;music.volume=.5;
+const playMusic=()=>{if(muted)return;const p=music.play();if(p&&p.catch)p.catch(()=>{})};
+const mstate=()=>{const on=!music.paused;mbtn.setAttribute('aria-pressed',on);mbtn.setAttribute('aria-label',on?'Pause the music':'Play the music')};
+music.addEventListener('play',mstate);music.addEventListener('pause',mstate);
+mbtn.addEventListener('click',()=>{if(music.paused){muted=false;playMusic()}else{muted=true;music.pause()}});
+let resume=false;document.addEventListener('visibilitychange',()=>{if(document.hidden){resume=!music.paused;music.pause()}else if(resume)playMusic()});
+
+// the arrow, drawn pointing up with its tip at 0,0 and its nock 202 units below, a rolled letter tied on near the feathers.
+// without its head it is buried in what it hit
+const A=202;
+const ARROW=head=>(head?'<path d="M0 0L-8.5 25 0 19.5 8.5 25Z" fill="#E6C47F" stroke="#6B4310" stroke-width="1.4" stroke-linejoin="round"/>':'<circle r="3.6" fill="#2A1A12" opacity=".5"/>')
+  +`<rect x="-2.4" y="${head?19:1}" width="4.8" height="${head?178:196}" rx="2.2" fill="#5E3A1C"/><rect x="-.7" y="${head?21:3}" width="1.4" height="${head?170:188}" fill="#B98048"/>`
+  +'<rect x="-6.5" y="104" width="13" height="30" rx="6" fill="#F6E6CA" stroke="#B88A3E" stroke-width="1.2"/><path d="M-6.5 113h13M-6.5 125h13" stroke="#9E1B32" stroke-width="1.6"/>'
+  +'<path d="M-1.8 148C-11 154-15 170-15 190L-1.8 183Z" fill="#9E1B32"/><path d="M1.8 148C11 154 15 170 15 190L1.8 183Z" fill="#E6C47F"/><rect x="-3.4" y="142" width="6.8" height="4" fill="#B88A3E"/><rect x="-3.4" y="191" width="6.8" height="10" rx="2" fill="#2A1A12"/>';
+
+// ornament helpers: petals that fall, flower strings that hang, a slow kolam behind
+const rain=(n,h)=>`<div class="rain" aria-hidden="true">${Array.from({length:n},(_,i)=>`<i style="left:${(i*37+11)%100}%;--s:${16+(i*7)%16}px;--u:url(decor/petal${1+i%6}.webp);--d:${9+(i*5)%7}s;--t:${-(i*1.7)%11}s;--x:${(i%2?1:-1)*(30+(i*13)%60)}px;--h:${h||1100}px"></i>`).join('')}</div>`;
+const strs=side=>`<div class="strs ${side}" aria-hidden="true">${[['string0',26],['string2',20],['string0',16]].map(([f,w])=>`<img src="img/${f}.webp" style="--w:clamp(${Math.round(w*.62)}px,${(w/5.2).toFixed(1)}vw,${w+6}px)" alt="">`).join('')}</div>`;
+
+/* ---------- the calendar and everything printed, from WEDDING ---------- */
+const mc=main.cal,Y=+mc.slice(0,4),M=+mc.slice(4,6)-1,DAY=+mc.slice(6,8);
+function calendarHTML(){
+  const HM=['जनवरी','फ़रवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्टूबर','नवंबर','दिसंबर'];
+  const WK=[['रवि','Sun'],['सोम','Mon'],['मंगल','Tue'],['बुध','Wed'],['गुरु','Thu'],['शुक्र','Fri'],['शनि','Sat']];
+  const first=new Date(Date.UTC(Y,M,1)).getUTCDay(),n=new Date(Date.UTC(Y,M+1,0)).getUTCDate(),on={};
+  W.events.forEach(e=>{const c=e.cal,d=+c.slice(6,8);if(+c.slice(0,4)===Y&&+c.slice(4,6)-1===M)(on[d]=on[d]||[]).push(e)});
+  let cells='<span class="d x"></span>'.repeat(first);
+  for(let d=1;d<=n;d++){const ev=on[d];cells+=`<span class="d${(first+d-1)%7===0?' su':''}${ev?' on':''}${d===DAY?' aim" id="aim':''}"><b>${d}</b>${ev?`<span class="lb">${ev.map(e=>esc(e.short||e.title)).join(' · ')}</span>`:''}${d===DAY?'<svg class="ring" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M78 14C58 0 16 4 8 32 2 58 36 78 66 70 94 62 98 28 70 11"/></svg>':''}</span>`}
+  cells+='<span class="d x"></span>'.repeat((7-(first+n)%7)%7);
+  return `<div class="bind"></div><div class="head"><span class="m rz">${when(main,{month:'long'})}</span><span class="r"><span class="hm rz" lang="hi">${HM[M]}</span><span class="y">${Y}</span></span></div><div class="bunting"></div>
+    <div class="wk">${WK.map(([h,e],i)=>`<span${i?'':' class="su"'}><span lang="hi">${h}</span><small>${e}</small></span>`).join('')}</div><div class="days">${cells}</div>`;
+}
+// the world, in units: the bow at the origin end, the calendar's wall far to the right. FAR and FRONT are how fast those layers pass
+const S=520,D=S*.2,P=S*.42,L=S*.8,BOW={x:0,y:520},FAR=.55,FRONT=1.35,XW=5000,XC=5800;
+{
+  document.title=`${W.bride} weds ${W.groom}`;
+  // far: the wall of painted windows, dark until the arrow brings the light
+  const wins=['win-scene','win-haldi','win-sangeet','win-invite','win-vivah','win-haldi'];
+  $('lyFar').innerHTML=`<div class="farwall"></div>${wins.map((w,i)=>`<img class="win" src="img/${w}.webp" style="left:${650+i*780}px${i===5?';transform:scaleX(-1)':''}" alt="" decoding="async">`).join('')}<div class="fardark"></div>`;
+  // mid: the floor, the guests the arrow flies over, the arch with the calendar, the bow
+  const ppl=[['in-mehndi',1350,492,388],['in-geet',2150,475,248],['in-naach',2950,457,405],['in-haldi',3750,472,382]];
+  $('lyMid').innerHTML=`<div class="floor"></div>
+    ${ppl.map(([f,x,w,h])=>`<img class="ppl" src="decor/${f}.webp" style="left:${x}px;top:${1004-h}px;width:${w}px" alt="" decoding="async">`).join('')}
+    ${[1900,2700,3500,4350].map(x=>`<span class="dy" style="left:${x}px;top:906px"><img src="decor/diya-lotus.webp" alt=""></span>`).join('')}
+    <img class="ppl" src="decor/kalash.webp" style="left:4560px;top:840px;width:150px" alt="">
+    <div class="wall" style="left:${XW}px"></div>
+    <div class="niche" style="left:${XC-490}px;top:-560px;width:980px;height:1491px"></div>
+    <img class="arch" src="img/arch.webp" style="left:${XC-490}px;top:-560px;width:980px" alt="">
+    <img class="lan" src="decor/lantern-1.webp" style="left:${XC-700}px;top:-330px;width:170px" alt="">
+    <img class="lan b" src="decor/lantern-3.webp" style="left:${XC+530}px;top:-330px;width:170px" alt="">
+    <div class="hang" id="hang" style="left:${XC-320}px;top:-40px"><i class="nail"></i><svg class="cord" viewBox="0 0 100 46" preserveAspectRatio="none" aria-hidden="true"><path d="M2 46L50 4 98 46" vector-effect="non-scaling-stroke"/></svg><div class="cal" id="cal" role="img" aria-label="A wall calendar for ${when(main,{month:'long'})} ${Y}">${calendarHTML()}</div></div>
+    <div class="middark"></div><div class="spot" style="left:${BOW.x+40}px;top:${BOW.y}px"></div>
+    <svg class="wsvg" aria-hidden="true"><defs><linearGradient id="gStreak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3DC" stop-opacity=".75"/><stop offset="1" stop-color="#FFF3DC" stop-opacity="0"/></linearGradient></defs>
+      <g id="tassel"></g>
+      <g id="bow"><path id="str" fill="none" stroke="#F6E6CA" stroke-width="2.6" stroke-linejoin="round"/><path id="limbA" fill="none" stroke="#2E0710" stroke-linecap="round" stroke-linejoin="round"/><path id="limbB" fill="none" stroke="#8E1C2C" stroke-linecap="round" stroke-linejoin="round"/><path id="limbC" fill="none" stroke="#E6C47F" stroke-linecap="round" stroke-linejoin="round"/><rect id="grip" fill="#5C0F1F" stroke="#E6C47F"/><g fill="#E6C47F"><circle id="tipL"/><circle id="tipR"/></g></g>
+      <g id="arw"><rect id="streak" x="-2.6" y="202" width="5.2" height="0" fill="url(#gStreak)"/>${ARROW(true)}</g>
+      <circle id="ghost" fill="rgba(251,235,208,.25)" stroke="#FBEBD0" stroke-width="4" opacity="0"/></svg>`;
+  // front: garlands, lanterns and petals passing close to the lens
+  let fr='';for(let x=1150;x<6300;x+=560)fr+=`<img class="ftor" src="decor/toran.webp" style="left:${x}px;top:-235px" alt="">`;
+  [1250,2250,3250,4250,5200].forEach((x,i)=>fr+=`<img class="flan" src="decor/lantern-${i%2?3:1}.webp" style="left:${x}px;top:-430px;animation-delay:${-i*.9}s" alt="">`);
+  for(let i=0;i<18;i++){const x=1300+i*290+(i*137%120),y=120+(i*263%780),s=34+(i*53%40);fr+=`<img class="fp" src="decor/petal${1+i%6}.webp" style="left:${x}px;top:${y}px;width:${s}px;animation-delay:${-i*.7}s" alt="">`}
+  $('lyFront').innerHTML=fr;
+
+  $('who2').textContent=`${W.bride} & ${W.groom}`;
+  $('title').innerHTML=`<p class="rz hi" lang="hi">${esc(W.aimHi)}</p><p class="tt">${esc(W.aimLine)}</p>`;
+  $('hint').innerHTML=`<small>Aim for the big day</small><span id="ht">Pull the string back, then let go</span>`;
+  $('after').innerHTML=`<p class="k">${esc(W.aimEn)}</p><p class="nm rz">${esc(W.bride)}<i>weds</i>${esc(W.groom)}</p><p class="dt">${dayOf(main)}, ${dateOf(main)} ${yearOf(main)} · ${esc(W.town)}</p><a class="bt p" id="open" href="#invite">Open the invitation</a>`;
+
+  /* ---- the invitation ---- */
+  $('hcard').innerHTML=`<img class="hbg" src="img/win-invite.webp" alt="" decoding="async"><div class="hgar"></div>
+    ${rain(12,1400)}<div class="htx"><p class="kick">Together with their families</p>
+    <h1><span class="rz n" id="n1">${esc(W.bride)}</span><span class="amp">&amp;</span><span class="rz n" id="n2">${esc(W.groom)}</span></h1>
+    <p class="hd">${dayOf(main)} · ${dateOf(main)} ${yearOf(main)}<br>${esc(W.town)}</p></div><p class="scroll" aria-hidden="true">Scroll</p>`;
+  $('fam').innerHTML=`<img class="bells" src="img/bells.webp" alt="">${strs('l')}${strs('r')}<img class="crn bl" src="img/corner.webp" alt=""><img class="crn br" src="img/corner.webp" alt="">
+    <div class="inv rv"><div class="gw"><img class="ds" src="decor/diya-stand.webp" alt=""><img class="gn" src="img/ganesha.webp" alt="Lord Ganesha" loading="lazy"><img class="ds" src="decor/diya-stand.webp" alt=""></div>
+    <p class="om rz" lang="hi">॥ श्री गणेशाय नमः ॥</p><p class="sl" lang="hi">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p></div>
+    <img class="knot rv" src="img/knot.webp" alt="">
+    <p class="lead ti rv">With the blessings of our elders</p><div class="royal rv"><img class="wm spin" src="decor/alpona.webp" alt=""><img src="img/royal-b.webp" alt="" loading="lazy"></div>
+    <div class="sides"><div class="side rv"><img class="ic" src="img/nath.webp" alt=""><span class="k">The bride</span><p class="nm rz">${esc(W.bride)}</p><p>daughter of<br><b>${esc(W.brideParents)}</b></p>${W.brideElders?`<p class="el">${esc(W.brideElders)}</p>`:''}</div>
+    <img class="lotus rv" src="img/lotus.webp" alt="">
+    <div class="side rv"><img class="ic" src="img/safa.webp" alt=""><span class="k">The groom</span><p class="nm rz">${esc(W.groom)}</p><p>son of<br><b>${esc(W.groomParents)}</b></p>${W.groomElders?`<p class="el">${esc(W.groomElders)}</p>`:''}</div></div>
+    <p class="req ti rv">request the honour of your presence as they begin their life together</p><img class="pea rv" src="img/peacocks.webp" alt="" loading="lazy">`;
+  $('count').innerHTML=`<div class="gar t"></div><img class="wm spin" src="img/kolam.webp" alt=""><img class="jh l" src="img/jhumka.webp" alt=""><img class="jh r" src="img/jhumka.webp" alt=""><img class="bowst rv" src="img/bow.webp" alt="" loading="lazy"><span class="k">The arrow lands in</span><div class="cd">${[['Days','दिन'],['Hours','घंटे'],['Minutes','मिनट'],['Seconds','सेकंड']].map(([e,h],i)=>`<div><b class="rz" id="cd${i}">0</b><span>${e}<i lang="hi">${h}</i></span></div>`).join('')}</div>
+    <p class="sm"><span class="ti">${dayOf(main)}, ${dateOf(main)} ${yearOf(main)}</span> · ${esc(main.time)}</p><div class="gar b"></div>`;
+  $('evs').innerHTML=`${strs('l')}${strs('r')}<img class="bells" src="img/bells.webp" alt=""><div class="baraat" aria-hidden="true"><img src="img/baraat.webp" alt="" loading="lazy"></div><span class="k">The path of the arrow</span><h2 class="rz" id="evh">On the way to the ${ord(DAY)}</h2><p class="sub">It passed every function on its way to the date. Here they are, with the time and what to wear.</p>
+    <div class="track" id="track"><div class="line"></div><svg class="flyer" id="flyer" aria-hidden="true"><g transform="rotate(180) scale(.5)">${ARROW(true)}</g></svg>
+    ${W.events.map((e,i)=>{const v=ven(e);return `<article class="ev rv${i%2?' r':''}"><span class="node"></span><div class="card"><img class="cc a" src="img/corner.webp" alt=""><img class="cc b" src="img/corner.webp" alt="">
+      <div class="win2 jk${e.art?'':' solo'}"><div class="art">${e.art?`<img class="bg" src="${e.art}" alt="" loading="lazy">`:''}${e.pic?`<img class="fig" src="${e.pic}" alt="" loading="lazy">`:''}</div><img class="frm" src="img/jharokha.webp" alt=""><span class="seal"><b class="rz">${when(e,{day:'numeric'})}</b><small>${when(e,{month:'short'})}</small></span></div>
+      <div class="etx"><p class="day">${dayOf(e)} · ${esc(e.time)}</p><h3 class="rz">${esc(e.title)}</h3>${e.venue?`<p class="day">${esc(v.name)}</p>`:''}${e.text?`<p class="x">${esc(e.text)}</p>`:''}
+      ${e.dress?`<p class="dress">${e.colours?`<span class="sw">${e.colours.map(c=>`<i style="--c:${c}"></i>`).join('')}</span>`:''}<span><b>Wear</b> · ${esc(e.dress)}</span></p>`:''}
+      ${e.sched?`<div class="sch">${e.sched.map(([t,x])=>`<div><b>${esc(t)}</b><span>${esc(x)}</span></div>`).join('')}</div>`:''}
+      <div class="ft"><button class="bt" type="button" data-ics="${e.key}">Add to calendar</button>${e.venue?`<a class="bt" href="${maps(v)}" target="_blank" rel="noopener">Directions</a>`:''}</div></div></div></article>`}).join('')}</div>`;
+  const vv=W.venue;
+  $('ven').innerHTML=`<img class="vl l" src="decor/lantern-1.webp" alt=""><img class="vl r" src="decor/lantern-3.webp" alt=""><span class="k"><span lang="hi">स्थान</span> · The venue</span><h2 class="rz" id="vnh">Where the arrow lands</h2>
+    <div class="vgrid"><div class="rv"><div class="win2 vwin"><div class="art"><img class="bg" src="img/win-scene.webp" alt="" loading="lazy"></div><img class="frm" src="img/arch.webp" alt=""></div></div>
+    <div class="rv"><p class="vn rz">${esc(vv.name)}</p><p class="va">${esc(vv.address)}</p>${vv.note?`<p class="vt">${esc(vv.note)}</p>`:''}
+    <div class="ft"><a class="bt p" href="${maps(vv)}" target="_blank" rel="noopener">Directions</a><button class="bt" type="button" data-ics="all">Add all to calendar</button></div></div></div>
+    <div class="ele rv" aria-hidden="true"><img src="img/elephants.webp" alt="" loading="lazy"><img class="kl" src="decor/kalash.webp" alt=""></div>`;
+  $('fin').innerHTML=`<div class="gar"></div>${rain(14,1200)}${strs('l')}${strs('r')}<div class="halo rv"><img class="wm spin" src="img/kolam.webp" alt=""><img class="shn" src="img/shehnai.webp" alt="" loading="lazy"></div><p class="hi rz rv" lang="hi">${esc(W.blessingHi)}</p><p class="b rv">${esc(W.blessing)}</p><p class="fm">The ${esc(W.families[0])} and ${esc(W.families[1])} families</p><div class="crest rv" aria-hidden="true"><img src="img/crest.webp" alt="" loading="lazy"><span class="mono rz">${esc([...W.bride][0])}<i>&amp;</i>${esc([...W.groom][0])}</span></div>
+    <div class="diyas" aria-hidden="true">${'<span><img src="decor/diya-lotus.webp" alt="" loading="lazy"></span>'.repeat(5)}</div><button class="bt g again" type="button" id="again">Shoot the arrow again</button>`;
+}
+const fits=()=>{const a=$('n1'),b=$('n2'),m=Math.min(110,$('hcard').clientWidth*.19);fit(a,m);fit(b,m);const s=Math.min(parseFloat(a.style.fontSize),parseFloat(b.style.fontSize));a.style.fontSize=b.style.fontSize=s+'px'};
+
+/* ---------- sounds: made on the spot, nothing to download but the dhol ---------- */
+let ac=null,dhol=null;
+function wake(){
+  try{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();
+    fetch('audio/dholak.mp3').then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>ac.decodeAudioData(b,ok,no))).then(b=>{dhol=b}).catch(()=>{})}
+  if(ac.state==='suspended')ac.resume()}catch(_){ac=null}
+}
+function noise(d){const b=ac.createBuffer(1,Math.ceil(ac.sampleRate*d),ac.sampleRate),c=b.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=Math.random()*2-1;const s=ac.createBufferSource();s.buffer=b;return s}
+function env(g,t,peak,a,d){g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(peak,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+a+d)}
+function twang(pf){if(!ac||muted)return;const t=ac.currentTime,o=ac.createOscillator(),f=ac.createBiquadFilter(),g=ac.createGain();
+  o.type='sawtooth';o.frequency.setValueAtTime(120+70*pf,t);o.frequency.exponentialRampToValueAtTime(62,t+.3);f.type='lowpass';f.frequency.value=1100;env(g,t,.26,.004,.34);
+  o.connect(f).connect(g).connect(ac.destination);o.start(t);o.stop(t+.4);
+  const n=noise(.05),h=ac.createBiquadFilter(),k=ac.createGain();h.type='highpass';h.frequency.value=2200;env(k,t,.12,.002,.04);n.connect(h).connect(k).connect(ac.destination);n.start(t)}
+// the flight: a bright rush while it is fast, a low drone while time slows near the date
+function rush(fast,slow){if(!ac||muted)return;const t=ac.currentTime,n=noise(fast+slow+.4),f=ac.createBiquadFilter(),g=ac.createGain();
+  f.type='bandpass';f.Q.value=1.1;f.frequency.setValueAtTime(700,t);f.frequency.exponentialRampToValueAtTime(2200,t+fast*.5);f.frequency.exponentialRampToValueAtTime(260,t+fast+.25);
+  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.16,t+.12);g.gain.setValueAtTime(.16,t+fast*.8);g.gain.exponentialRampToValueAtTime(.06,t+fast+.25);g.gain.exponentialRampToValueAtTime(.0001,t+fast+slow+.2);
+  n.connect(f).connect(g).connect(ac.destination);n.start(t)}
+function thunk(){if(!ac||muted)return;const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();
+  o.type='sine';o.frequency.setValueAtTime(160,t);o.frequency.exponentialRampToValueAtTime(40,t+.18);env(g,t,.8,.003,.3);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.35);
+  const n=noise(.09),f=ac.createBiquadFilter(),k=ac.createGain();f.type='lowpass';f.frequency.value=900;env(k,t,.45,.001,.08);n.connect(f).connect(k).connect(ac.destination);n.start(t);
+  if(dhol){const s=ac.createBufferSource(),v=ac.createGain();v.gain.value=.8;s.buffer=dhol;s.connect(v).connect(ac.destination);s.start(t+.12)}}
+const buzz=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(_){}};
+
+/* ---------- the range: a bow in the dark, a camera that rides with the arrow ---------- */
+const range=$('range'),cam=$('cam'),lyF=$('lyFar'),lyM=$('lyMid'),lyN=$('lyFront'),hang=$('hang'),aim=$('aim'),bowG=$('bow'),arw=$('arw'),ghost=$('ghost'),streak=$('streak'),ht=()=>$('ht');
+const limbs=['limbA','limbB','limbC'].map($),str=$('str'),grip=$('grip'),tipL=$('tipL'),tipR=$('tipR');
+const WIDE='(min-width:900px) and (min-aspect-ratio:5/4)';
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),sm=x=>{x=clamp(x,0,1);return x*x*(3-2*x)},deg=a=>a*180/Math.PI;
+const rot=(x,y,a)=>({x:x*Math.cos(a)-y*Math.sin(a),y:x*Math.sin(a)+y*Math.cos(a)});
+const TH0=Math.PI/2;                       // the bow aims along the corridor, to the right
+let VW=1,VH=1,st='ready',phase='idle',th=TH0,pull=0,touched=false,taps=0,drag=null,rel=null,fly=null,auto=0,demo0=0,last=performance.now(),raf=0,
+    camS=null,shake=0,shake0=0,hitT=0,stuck=null,wob=0,mark=null,acted=false,toInvite=0,skipGo=false;
+// a world position inside the mid layer: offsets ignore the camera's transforms
+function wpos(el){let x=0,y=0;while(el&&el!==lyM){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent}return{x,y}}
+// where the arrow lands: just short of the figure on the side it comes from, so the date stays readable
+function target(dir){const b=aim.querySelector('b'),p=wpos(b),cx=p.x+b.offsetWidth/2,cy=p.y+b.offsetHeight*.5,o=b.offsetWidth*.5+aim.offsetWidth*.06;return{x:cx-dir.x*o,y:cy-dir.y*o*.8}}
+const kOf=(w,h)=>Math.min(VW/w,VH/h),wide=()=>matchMedia(WIDE).matches;
+// the camera's framings: the bow alone, the ride, the approach, and the calendar in its arch
+const kIdle=()=>wide()?kOf(1500,760):kOf(660,900),kRide=()=>wide()?kOf(1900,1150):kOf(780,1500),kNear=()=>wide()?kOf(1050,540):kOf(560,1000);
+const idleCam=()=>({x:-10,y:BOW.y,k:kIdle(),r:0});
+function finalCam(){
+  const c=$('cal'),p=wpos(c),w=c.offsetWidth,h=c.offsetHeight;
+  if(wide()){const k=Math.min(VH*.78/(h+120),VW*.46/w);return{x:p.x+w/2-VW/k*.21,y:p.y+h/2+10,k,r:0}}
+  const k=Math.min(VW*.92/w,VH*.55/(h+60));return{x:p.x+w/2,y:p.y+(VH/2-Math.max(78,VH*.1))/k,k,r:0};
+}
+// on a tall screen the names sit in the room under the calendar's final frame
+function setCb(){if(wide())return;const f=finalCam(),c=$('cal'),p=wpos(c);range.style.setProperty('--cb',Math.round(VH/2+(p.y+c.offsetHeight-f.y)*f.k)+'px')}
+function layout(){
+  VW=range.clientWidth;VH=range.clientHeight;if(!camS)camS=idleCam();
+  limbs[0].setAttribute('stroke-width',S*.06);limbs[1].setAttribute('stroke-width',S*.036);limbs[2].setAttribute('stroke-width',S*.008);
+  grip.setAttribute('x',-S*.08);grip.setAttribute('y',-S*.055);grip.setAttribute('width',S*.16);grip.setAttribute('height',S*.08);grip.setAttribute('rx',S*.02);grip.setAttribute('stroke-width',S*.012);
+  tipL.setAttribute('r',S*.02);tipR.setAttribute('r',S*.02);ghost.setAttribute('r',S*.07);
+  // the tassel under the grip: a gold thread and three marigolds
+  const tx0=BOW.x+S*.07,ty0=BOW.y+S*.04;$('tassel').innerHTML=`<path d="M${tx0} ${ty0}q30 70 26 150" fill="none" stroke="#E6C47F" stroke-width="3"/>${[0,1,2].map(i=>`<circle cx="${tx0+22+i*2}" cy="${ty0+92+i*26}" r="${14-i*2}" fill="${i%2?'#E58A10':'#F4A51C'}"/>`).join('')}<path d="M${tx0+26} ${ty0+150}l-7 26M${tx0+26} ${ty0+150}l0 30M${tx0+26} ${ty0+150}l7 26" stroke="#E6C47F" stroke-width="2.4"/>`;
+  setCb();
+}
+function drawBow(p,v){
+  const tx=S/2-p*.17,ty=D+p*.3,cy=-S*.11+p*.05,gx=S*.08,hk=S*.045,hx=tx+S*.035;
+  const d=`M${-hx} ${ty-hk}Q${-tx-S*.004} ${ty-hk*.1} ${-tx} ${ty}Q${-tx*.62} ${cy} ${-gx} ${-S*.012}L${gx} ${-S*.012}Q${tx*.62} ${cy} ${tx} ${ty}Q${tx+S*.004} ${ty-hk*.1} ${hx} ${ty-hk}`;
+  limbs.forEach(l=>l.setAttribute('d',d));str.setAttribute('d',`M${-tx} ${ty}L0 ${D+p+v}L${tx} ${ty}`);
+  tipL.setAttribute('cx',-hx);tipL.setAttribute('cy',ty-hk);tipR.setAttribute('cx',hx);tipR.setAttribute('cy',ty-hk);
+  bowG.setAttribute('transform',`translate(${BOW.x} ${BOW.y}) rotate(${deg(th)})`);
+}
+const setArrow=(x,y,a,len)=>{arw.setAttribute('transform',`translate(${x} ${y}) rotate(${deg(a)}) scale(${L/A})`);streak.setAttribute('height',len/(L/A))};
+// the flight path: a cubic curve that leaves the way the bow was aimed and comes into the date rising a little
+const bz=(p,s)=>{const u=1-s;return{x:u*u*u*p[0].x+3*u*u*s*p[1].x+3*u*s*s*p[2].x+s*s*s*p[3].x,y:u*u*u*p[0].y+3*u*u*s*p[1].y+3*u*s*s*p[2].y+s*s*s*p[3].y}};
+const bzd=(p,s)=>{const u=1-s;return{x:3*u*u*(p[1].x-p[0].x)+6*u*s*(p[2].x-p[1].x)+3*s*s*(p[3].x-p[2].x),y:3*u*u*(p[1].y-p[0].y)+6*u*s*(p[2].y-p[1].y)+3*s*s*(p[3].y-p[2].y)}};
+const END={x:Math.cos(-.2),y:Math.sin(-.2)},VF=2700,VS=560,SLOW=620;   // fast and slow speeds, in units a second, and how far out time slows
+function path(){
+  const o=rot(0,D+pull-L,th),a={x:BOW.x+o.x,y:BOW.y+o.y},b=target(END),dir={x:Math.sin(th),y:-Math.cos(th)};
+  const p=[a,{x:a.x+dir.x*900,y:a.y+dir.y*900},{x:b.x-END.x*650,y:b.y-END.y*650},b],lut=[0];let len=0,q=a;
+  for(let i=1;i<=160;i++){const r=bz(p,i/160);len+=Math.hypot(r.x-q.x,r.y-q.y);lut.push(len);q=r}
+  return{p,lut,len,b};
+}
+function sAt(f,d){const l=f.lut,n=l.length-1;let i=1;while(i<n&&l[i]<d)i++;const a=l[i-1],b=l[i];return(i-1+(b>a?(d-a)/(b-a):0))/n}
+function applyCam(){
+  const k=camS.k,sx=shake?(Math.random()-.5)*shake:0,sy=shake?(Math.random()-.5)*shake:0;
+  const t=(ly,f)=>ly.style.transform=`translate(${VW/2-camS.x*f*k+sx}px,${VH/2-camS.y*k+sy}px) scale(${k})`;
+  t(lyF,FAR);t(lyM,1);t(lyN,FRONT);cam.style.transform=Math.abs(camS.r)>.01?`rotate(${camS.r}deg)`:'';
+}
+const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+function frame(){
+  raf=0;const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;let p=pull,v=0,g=0,tgt=null,rp=8,rk=6;
+  if(auto){const k=Math.min(1,(now-auto)/650);p=pull=P*.86*(1-Math.pow(1-k,3));if(k>=1){auto=0;shoot();p=0}}
+  if(rel){const t=Math.max(0,now-rel.t);if(t<60)p=rel.p*(1-t/60);else{p=0;const s=(t-60)/1000;v=rel.p*.22*Math.sin(s*2*Math.PI*15)*Math.exp(-s*7);if(s>.9)rel=null}}
+  else if(st==='ready'&&!touched&&!reduce){   // the bow shows how: a slow pull and a let-go, every few seconds, until someone tries
+    const t=(now-demo0)%3600,k=t<400?0:t<1400?(t-400)/1000:t<1800?1:t<2000?1-(t-1800)/200:0;p=P*.4*(k*k*(3-2*k));g=t>350&&t<1850?1:0}
+  drawBow(p,v);
+  const pf=p/P;
+  if(fly&&!fly.hit){
+    const r=fly.len-fly.d,vel=VS+(VF-VS)*sm((r-SLOW)/380);fly.d=Math.min(fly.len,fly.d+vel*dt);fly.t+=dt;
+    const s=sAt(fly,fly.d),pt=bz(fly.p,s),tg=bzd(fly.p,s),phi=Math.atan2(tg.x,-tg.y)+.045*Math.sin(fly.t*55)*Math.exp(-fly.t*1.6);
+    setArrow(pt.x,pt.y,phi,vel*.075);fly.pt=pt;fly.v=vel;
+    if(r<SLOW+520&&phase==='ride')phase='near';
+    if(fly.d>=fly.len){fly.hit=true;impact(phi)}
+  }else if(st==='ready'||st==='drawing'){const t=rot(0,D+p-L,th);setArrow(BOW.x+t.x,BOW.y+t.y,th,0)}
+  const n=rot(0,D+p+S*.06,th);ghost.setAttribute('cx',BOW.x+n.x);ghost.setAttribute('cy',BOW.y+n.y);ghost.setAttribute('opacity',g*.9);
+  // the camera: each framing is a target it eases towards, quickly while it rides with the arrow, slowly when it settles
+  if(phase==='idle'){const q=pull/P;tgt={x:-10-90*q,y:BOW.y,k:kIdle()*(1+.03*q),r:0}}
+  else if(phase==='ride'){const k=kRide(),e=sm(fly.t/.5);rp=4+10*e;rk=2.2;tgt={x:fly.pt.x-VW/k*.1+fly.v/rp,y:fly.pt.y*.6+BOW.y*.4,k,r:1.3*Math.sin(fly.t*2.1)*e}}
+  else if(phase==='near'){const k=kNear(),r=fly.len-fly.d;rp=3.4;rk=2.6;tgt={x:fly.b.x-VW/k*.1,y:fly.b.y+10,k:k*(.72+.28*sm(1-r/(SLOW+520))),r:0}}
+  else if(phase==='hit'&&now-hitT>520)phase='final';   // a held breath on the hit before the camera pulls back
+  if(phase==='final'){tgt=finalCam();rp=2.3;rk=2.3}
+  let moving=false;
+  if(tgt){const a=1-Math.exp(-dt*rp),b=1-Math.exp(-dt*rk);camS.x+=(tgt.x-camS.x)*a;camS.y+=(tgt.y-camS.y)*a;camS.k+=(tgt.k-camS.k)*b;camS.r+=(tgt.r-camS.r)*a;
+    moving=Math.abs(tgt.x-camS.x)>.5||Math.abs(tgt.y-camS.y)>.5||Math.abs(tgt.k-camS.k)>.0005||Math.abs(camS.r)>.01}
+  if(shake){shake=shake0*Math.exp(-(now-hitT)/1000*7);if(shake<.4)shake=0}
+  applyCam();
+  $('vig').style.opacity=phase==='idle'?.75+.25*pf:phase==='ride'?.45:phase==='near'?.7:phase==='hit'?.8:.12;
+  if(wob&&stuck){const s=(now-wob)/1000,w=.07*Math.sin(s*38)*Math.exp(-s*6);stuck.firstChild.setAttribute('transform',stuck.dataset.t+` rotate(${deg(w)})`);if(s>.9){wob=0;stuck.firstChild.setAttribute('transform',stuck.dataset.t)}}
+  if(st!=='done'||rel||wob||shake||phase!=='final'||moving)kick();
+  else range.classList.add('crisp');
+}
+function shoot(){
+  if(reduce){mark=null;land(END,true);return}
+  st='flying';phase='ride';touched=true;range.classList.remove('drawing');range.classList.add('flying');
+  const pf=Math.min(1,pull/P);fly={...path(),d:0,t:0,pt:{x:0,y:0},v:VF};mark=fly.b;
+  rel={p:pull,t:performance.now()};pull=0;shake0=shake=6;hitT=performance.now();
+  twang(pf);rush((fly.len-SLOW-380)/VF+.15,SLOW/VS+.2);buzz(12);kick();
+}
+// the hit: a held breath, a flash, a shake, the calendar swings, the date is circled, the petals fly
+function impact(phi){
+  hitT=performance.now();phase='hit';shake0=shake=24;
+  thunk();buzz([0,30,40,30]);$('flash').animate([{opacity:.7},{opacity:0}],{duration:380,easing:'ease-out'});
+  land(null,false,phi);
+}
+function land(dir,instant,phi){
+  st='done';arw.style.visibility='hidden';range.classList.remove('flying','drawing');
+  const b=mark||target(dir),hp=wpos(hang);if(phi==null)phi=Math.atan2(dir.x,-dir.y);
+  hang.insertAdjacentHTML('beforeend',`<svg class="stuck" aria-hidden="true"><g>${ARROW(false)}</g></svg>`);
+  stuck=hang.lastElementChild;stuck.dataset.t=`translate(${b.x-hp.x} ${b.y-hp.y}) rotate(${deg(phi)}) scale(${L/A})`;stuck.firstChild.setAttribute('transform',stuck.dataset.t);
+  if(!instant){wob=performance.now();hang.classList.remove('swing');void hang.offsetWidth;hang.classList.add('swing');petals(b.x-hp.x,b.y-hp.y)}
+  range.classList.add('done');setCb();
+  range.setAttribute('aria-label',`The arrow found ${dayOf(main)}, ${dateOf(main)} ${yearOf(main)}`);
+  if(instant){phase='final';camS=finalCam();shake=0}
+  setTimeout(()=>{$('after').classList.add('on');H.classList.remove('shut');$('main').inert=false;fits();updTrack()},instant?0:1500);
+  clearTimeout(toInvite);
+  if(skipGo){skipGo=false;toInvite=setTimeout(go,reduce?0:instant?700:1900)}
+  else toInvite=setTimeout(()=>{if(!acted)go()},instant?3500:5600);   // the invitation opens by itself unless the guest has started looking around
+  kick();
+}
+function petals(x,y){
+  for(let i=0;i<20;i++){const im=new Image(),s=26+Math.random()*22,a=Math.random()*Math.PI*2,d=90+Math.random()*170,dx=Math.cos(a)*d,dy=Math.sin(a)*d*.8-40,rt=(Math.random()-.5)*540;
+    im.src=`decor/petal${1+i%6}.webp`;im.alt='';im.className='pt';im.style.cssText=`left:${x-s/2}px;top:${y-s/2}px;width:${s}px`;hang.appendChild(im);
+    im.animate([{transform:'translate(0,0) rotate(0) scale(.3)',opacity:1},{transform:`translate(${dx}px,${dy}px) rotate(${rt/2}deg) scale(1)`,opacity:1,offset:.4},{transform:`translate(${dx*1.25}px,${dy+200}px) rotate(${rt}deg) scale(.9)`,opacity:0}],
+      {duration:1700+Math.random()*700,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>im.remove()}
+}
+const go=()=>$('invite').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+function autoShoot(){st='drawing';touched=true;th=TH0;auto=performance.now();kick()}
+
+range.addEventListener('pointerdown',e=>{
+  if(st!=='ready'||e.button>0||e.target.closest('a,button'))return;
+  e.preventDefault();wake();drag={x:e.clientX,y:e.clientY,id:e.pointerId,moved:false};
+  try{range.setPointerCapture(e.pointerId)}catch(_){}
+});
+range.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(!drag.moved){if(Math.hypot(dx,dy)<8)return;drag.moved=true;touched=true;st='drawing';range.classList.add('drawing')}
+  // pulling back (to the left) draws the string; moving up or down swings the aim a little. Screen pixels become world units through the camera
+  const k=camS.k,back=-dx/k,side=dy/k;
+  pull=clamp(back*.9,0,P);th=TH0+clamp(-Math.atan2(side,Math.max(back,60))*.7,-.38,.38);kick();
+});
+function letGo(e,cancel){
+  if(!drag||e.pointerId!==drag.id)return;const moved=drag.moved;drag=null;range.classList.remove('drawing');
+  if(!moved){if(cancel)return;
+    if(++taps>=2){playMusic();autoShoot()}           // two taps and no pull: the bow shoots by itself
+    else{demo0=performance.now()-400;ht().textContent='Hold the bow, pull the string back, and let go'}
+    return}
+  if(!cancel&&pull>=P*.28){playMusic();shoot();return}
+  rel={p:pull,t:performance.now()};pull=0;st='ready';th=TH0;ht().textContent='Pull it a little further back, then let go';kick();
+}
+range.addEventListener('pointerup',e=>letGo(e,false));
+range.addEventListener('pointercancel',e=>letGo(e,true));
+$('fire').addEventListener('click',()=>{if(st!=='ready')return;wake();playMusic();autoShoot()});
+$('skip').addEventListener('click',e=>{
+  e.preventDefault();if(st==='done'){go();return}
+  wake();playMusic();skipGo=true;
+  if(st==='flying')return;
+  drag=null;auto=0;pull=0;mark=null;land(END,true);
+});
+$('open').addEventListener('click',e=>{e.preventDefault();clearTimeout(toInvite);go()});
+['wheel','touchstart','keydown'].forEach(k=>addEventListener(k,()=>{if(st==='done')acted=true},{passive:true}));
+addEventListener('pointerdown',()=>{if(st==='done')acted=true});
+
+// shoot again: back to the dark, the arrow pulled out, the bow strung
+function reset(){
+  if(stuck){stuck.remove();stuck=null}
+  st='ready';phase='idle';touched=false;taps=0;pull=0;rel=null;fly=null;auto=0;acted=false;wob=0;mark=null;shake=0;clearTimeout(toInvite);
+  arw.style.visibility='';range.classList.remove('done','flying');$('after').classList.remove('on');hang.classList.remove('swing');
+  range.setAttribute('aria-label','A bow in the dark. Pull the string back and let go');ht().textContent='Pull the string back, then let go';
+  H.classList.add('shut');$('main').inert=true;range.classList.remove('crisp');scrollTo(0,0);demo0=performance.now();camS=idleCam();th=TH0;kick();
+}
+$('again').addEventListener('click',()=>{
+  if(scrollY<2||reduce){reset();return}
+  let done=false;const fin=()=>{if(!done){done=true;reset()}};
+  if('onscrollend' in window)addEventListener('scrollend',fin,{once:true});setTimeout(fin,1400);
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ---------- the invitation in motion: reveals, the countdown, the arrow down the path ---------- */
+if('IntersectionObserver' in window){
+  new IntersectionObserver(([x])=>H.classList.toggle('top',x.intersectionRatio>.5),{threshold:[0,.5,1]}).observe(range);
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}}),{threshold:.15,rootMargin:'0px 0px -5% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  const vis=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('off',!x.isIntersecting)),{rootMargin:'150px 0px'});
+  [range,...document.querySelectorAll('main>section')].forEach(el=>vis.observe(el));
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('seen'));
+{
+  const a=main.cal.split('/')[0],t0=Date.UTC(+a.slice(0,4),+a.slice(4,6)-1,+a.slice(6,8),+a.slice(9,11),+a.slice(11,13))-330*6e4;
+  const tick=()=>{const s=Math.max(0,Math.floor((t0-Date.now())/1000));[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60].forEach((n,i)=>{const el=$('cd'+i);if(el.textContent!=String(n))el.textContent=n})};
+  tick();setInterval(tick,1000);
+}
+const track=$('track'),flyer=$('flyer'),evEls=[...document.querySelectorAll('.ev')];
+let tm=null,lastY=-1;const hits=evEls.map(()=>false);
+$('main').addEventListener('load',()=>{tm=null},true);   // a picture above the path changes where it sits
+function updTrack(){   // the little arrow travels down the dashed line as you scroll, and marks each function it reaches
+  if(!tm){const r=track.getBoundingClientRect();tm={top:r.top+scrollY,h:track.offsetHeight,at:evEls.map(el=>el.offsetTop+40),vh:innerHeight}}
+  const y=Math.round(clamp(scrollY+tm.vh*.55-tm.top,0,tm.h));if(y===lastY)return;lastY=y;
+  flyer.style.transform=`translateY(${y}px)`;tm.at.forEach((a,i)=>{const h=a<=y;if(h!==hits[i]){hits[i]=h;evEls[i].classList.toggle('hit',h)}});
+}
+let tq=0;addEventListener('scroll',()=>{if(!tq)tq=requestAnimationFrame(()=>{tq=0;updTrack()})},{passive:true});
+
+layout();demo0=performance.now();kick();
+let rw=innerWidth,rh=innerHeight;addEventListener('resize',()=>{tm=null;if(innerWidth===rw&&Math.abs(innerHeight-rh)<120){if(st==='done')updTrack();return}rw=innerWidth;rh=innerHeight;layout();if(st==='done'){range.classList.remove('crisp');fits();updTrack()}kick()});
+document.fonts&&document.fonts.ready.then(()=>{fits();setCb();kick()});
+addEventListener('load',()=>range.querySelectorAll('img').forEach(i=>{try{i.decode().catch(()=>{})}catch(_){}}));
+</script>
+</body></html>
